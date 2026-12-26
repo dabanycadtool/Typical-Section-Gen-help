@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>User Manual - DaB ANY Typical Section Utility</title>
+    <title>User Manual - Road Section Generator</title>
     
     <style>
         /* Base Page Layout */
@@ -37,35 +37,31 @@
         .construction-box { background: #fff8dc; border-left: 4px solid #ffb900; padding: 15px; margin: 15px 0; border-radius: 4px; color: #856404; font-weight: 500; }
     </style>
 
-       <!-- Automated Scroll-to-Top Logic Execution Script -->
+    <!-- Automated Scroll-to-Top Logic Execution Script -->
     <script>
-        // Completely disables browser memory tracking for previous scroll heights
         if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
         }
-
-        // Forces absolute zero alignment on initial asset mounting passes
         window.addEventListener('DOMContentLoaded', () => {
             window.scrollTo(0, 0);
         });
     </script>
-
 </head>
 <body>
 
-
-       <nav>
+    <nav>
         <!-- Logo Image -->
         <div style="text-align: left; margin-bottom: 25px;">
             <img src="DaB_ANY_Logo.png" alt="DaB ANY CAD Tools" style="width: 100%; max-width: 220px; height: auto;">
         </div>
 
-        <!-- CHAPTER 1 (Removed 'open' attribute) -->
+        <!-- CHAPTER 1 -->
         <details>
             <summary>1. Overview</summary>
             <ul>
                 <li><a href="#getting-started">Getting Started</a></li>
-                <li><a href="#licence">Licence</a></li>
+                <li><a href="#licence">Licence &amp; Subscription</a></li>
+                <li><a href="#basic-vs-advanced">Basic vs. Advanced Tiers</a></li>
                 <li><a href="#policy">Policy</a></li>
             </ul>
         </details>
@@ -82,7 +78,7 @@
             </ul>
         </details>
 
-        <!-- CHAPTER 3 (Removed 'open' attribute) -->
+        <!-- CHAPTER 3 -->
         <details>
             <summary>3. Typical Section Elements</summary>
             <ul>
@@ -131,7 +127,7 @@
                 <li><a href="#theme">Theme</a></li>
                 <li><a href="#text-color">Text Color</a></li>
                 <li><a href="#font">Font</a></li>
-                <li><a href="#text-style">Text Style</a></li>
+                <li><a href="#text-style">Tick Style</a></li>
                 <li><a href="#export">Export</a></li>
             </ul>
         </details>
@@ -145,80 +141,110 @@
         </details>
     </nav>
 
-
     <!-- Main Content Container Frame -->
-    
-
     <main>
-        <h1>DaB ANY CAD: Typical Section Utility — User Manual</h1>
+        <h1>DaB ANY CAD: Road Section Generator — User Manual</h1>
         <p>Welcome to the official documentation. Select any chapter from the left-hand navigation index to view specific guidelines.</p>
 
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 1: OVERVIEW                        -->
         <!-- ========================================== -->
         <h2 id="getting-started">Getting Started</h2>
-        <p>The <strong>DaB ANY Typical Section Utility</strong> is a high-performance parametric plug-in engineered for Autodesk® AutoCAD® and Civil 3D®. It streamlines urban design workflows by dynamically generating compliant roadway cross-sections and streetscape assemblies directly within your model space environment based on custom engineering parameters.</p>
+        <p>The <strong>Road Section Generator</strong> is a high-performance parametric plug-in engineered for Autodesk® AutoCAD® and Civil 3D®. It streamlines urban design workflows by dynamically generating compliant roadway cross-sections and streetscape assemblies directly within your model space environment based on custom engineering parameters.</p>
         
-     <h3>System Requirements</h3>
+        <h3>System Requirements</h3>
         <ul>
-            <li><strong>Host Application:</strong> Autodesk® AutoCAD® or Civil 3D® (Versions 2025 through 2026+)</li>
+            <li><strong>Host Application:</strong> Autodesk® AutoCAD® or Civil 3D® (Versions 2024 through 2027)</li>
             <li><strong>Operating System:</strong> Microsoft® Windows® 10 or 11 (64-bit / x64 Architecture Required)</li>
-            <li><strong>Runtime Environment:</strong> Microsoft® .NET Desktop Runtime 8.0 (automatically managed by modern AutoCAD installations)</li>
+            <li><strong>Runtime Environment:</strong> Microsoft® .NET Framework 4.8 (AutoCAD 2024), .NET Desktop Runtime 8.0 (AutoCAD 2025–2026), or .NET Desktop Runtime 10.0 (AutoCAD 2027)</li>
             <li><strong>User Interface Framework:</strong> Windows Presentation Foundation (WPF) Desktop Core</li>
         </ul>
 
-               <h3>Installation & Quick Launch</h3>
-        <p>The utility features a fully automated installer tailored for the Autodesk® App Store environment. Upon executing the <code>.msi</code> package, all binaries, dependencies, and menu configurations are deployed directly into your system's secure <code>ApplicationPlugins</code> directory.</p>
+        <h3>Installation &amp; Quick Launch</h3>
+        <p>The Road Section Generator features a fully automated installer tailored for the Autodesk® App Store environment. Upon installation, all binaries, dependencies, and menu configurations are deployed directly into your system's secure <code>ApplicationPlugins</code> directory.</p>
         <p>To initialize the program within your active CAD workspace:</p>
         <ol style="line-height: 1.6; margin-left: 20px;">
-            <li>Launch <strong>AutoCAD®</strong> or <strong>Civil 3D®</strong> (Version 2025 or newer).</li>
+            <li>Launch <strong>AutoCAD®</strong> or <strong>Civil 3D®</strong> (Versions 2024 through 2027).</li>
             <li>Look for the newly added <strong>DaB ANY CAD Tools</strong> tab on your top AutoCAD Ribbon menu interface.</li>
-            <li>Click the <strong>Typical Section Utility</strong> button icon within the ribbon panel to dynamically toggle the interface control board.</li>
-            <li><em>Alternative Command Line Method:</em> You can also type <strong><code>DAB_TYPICALSECTION</code></strong> directly into the command prompt at any time to execute the app.</li>
+            <li>Click the <strong>Road Section Generator</strong> button icon within the ribbon panel to dynamically toggle the interface control board.</li>
+            <li><em>Alternative Command Line Method:</em> You can also type <strong><code>SECTION_UTI</code></strong> directly into the command prompt at any time to execute the app. Additional commands include <strong><code>SECTION_UTI_HELP</code></strong> (opens this manual) and <strong><code>SECTION_UTI_ABOUT</code></strong> (displays licensing and policy information).</li>
         </ol>
 
-        <h2 id="licence">Licence Management</h2>
-        <p>We provide a fully functional, risk-free <strong>7-Day Free Trial</strong> for all new users to evaluate the parametric configuration engine. After the trial period expires, an <strong>Annual Subscription License</strong> is required to maintain access to section-generation and export routines.</p>
+        <h2 id="licence">Licence &amp; Subscription Management</h2>
+        <p>We provide a fully functional <strong>30-Day Free Trial</strong> through the Autodesk App Store so new users can evaluate the parametric configuration engine before purchasing. After the trial period expires, an active <strong>Autodesk App Store Subscription</strong> (<strong>$25 USD/month</strong> or <strong>$180 USD/year</strong>) is required to maintain access to section-generation and export routines.</p>
         
-        <h3>Activation Steps</h3>
-        <p>When the application launches, the licensing screen will display your unique, secure <strong>Hardware Fingerprint (Machine ID)</strong>.</p>
+        <h3>Autodesk Entitlement Verification</h3>
+        <p>Road Section Generator integrates directly with the Autodesk App Store <code>checkentitlement</code> API:</p>
         <ol style="line-height: 1.6; margin-left: 20px;">
-            <li>Copy the generated Machine ID string directly from the prompt window.</li>
-            <li>Submit this ID alongside your Autodesk App Store purchase token or invoice to receive your unique Annual Activation Key.</li>
-            <li>Paste your key into the text field and click <strong>Activate License</strong>. The utility will store this authorization locally on your device for uninterrupted usage.</li>
+            <li>Sign in to AutoCAD® or Civil 3D® using the same Autodesk Account used to download your trial or subscription from the Autodesk App Store.</li>
+            <li>On launch, the plug-in automatically verifies your active entitlement status against the Autodesk App Store API.</li>
+            <li>An active trial or subscription unlocks the application seamlessly—no manual hardware key submission is required.</li>
         </ol>
 
-        <h2 id="policy">Privacy Policy & Security Compliance</h2>
+        <h2 id="basic-vs-advanced">Basic vs. Advanced Feature Tiers</h2>
+        <p>Road Section Generator supports tiered access aligned with your active licensing status:</p>
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
+            <thead>
+                <tr style="background-color: #f6f8fa; border-bottom: 2px solid #eaeaea;">
+                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 28%;">Capability</th>
+                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 36%;">Basic</th>
+                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 36%;">Advanced / Full Trial</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Core Section Elements</strong></td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Core roadway geometry &amp; standard cross-section layout</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Full access to all roadway, streetscape, earthwork, barrier &amp; wall elements</td>
+                </tr>
+                <tr style="background-color: #fafbfc;">
+                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Render &amp; Material Styles</strong></td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Standard Wireframe (<code>-WF</code>) generation</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Wireframe (<code>-WF</code>), Detail Hatch (<code>-DET</code>) &amp; Realistic Solid (<code>-REA</code>) modes</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Supplemental Entourage Assets</strong></td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Limited / preview-only</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Full library insertion (People, Vehicles, Vegetation, Street Lights, Underground, etc.)</td>
+                </tr>
+                <tr style="background-color: #fafbfc;">
+                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Live Preview &amp; Export</strong></td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Live preview inspection</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Full theme overrides, custom backgrounds &amp; high-resolution image export</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 id="policy">Privacy Policy &amp; Security Compliance</h2>
         <p>We prioritize your project security and design confidentiality. In strict compliance with Autodesk App Store Developer Guidelines, our software operates using a fully transparent, localized architecture.</p>
         <ul>
             <li><strong>Zero Data Exfiltration:</strong> We do not collect, view, store, or transmit your CAD drawing files (<code>.dwg</code>), design variations, project metadata, or any corporate intellectual property.</li>
             <li><strong>Secure Local Storage:</strong> All licensing preferences and system configurations are saved locally on your workstation within the secure Windows Registry hive (<code>HKEY_CURRENT_USER\Software\DAB_ANY\...</code>).</li>
             <li><strong>No Tracking:</strong> This software operates free of third-party analytics trackers, background metrics collection, or behavioral profiling scripts. Network access is strictly restricted to secure API validation during software activation.</li>
         </ul>
-        <p>The comprehensive policy is published online for legal, corporate infrastructure, and IT clearance reviews. You can access the live updates directly here: <a href="https://dabanycadtool.github.io/dabany-policy/" target="_blank">DaB ANY CAD Privacy Policy & Terms</a>.</p>
+        <p>The comprehensive policy is published online for legal, corporate infrastructure, and IT clearance reviews. You can access the live updates directly here: <a href="https://dabanycad.com/DaBANY-CAD-Policy/" target="_blank">DaB ANY CAD Privacy Policy &amp; Terms</a>.</p>
 
-              
-               <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 2: CORE OPERATION                  -->
         <!-- ========================================== -->
         <h2 id="how-to-use-the-application">How to Use the Application</h2>
-        <p>The <strong>DaB ANY Typical Section Utility</strong> operates inside a native, dockable <strong>AutoCAD® Palette Set</strong>. This modern interface can float freely across multiple monitors or cleanly snap/dock to either side of your active drawing workspace—ensuring your design canvas remains fully interactive while you manipulate section parameters.</p>
+        <p>The <strong>Road Section Generator</strong> operates inside a native, dockable <strong>AutoCAD® Palette Set</strong>. This modern interface can float freely across multiple monitors or cleanly snap/dock to either side of your active drawing workspace—ensuring your design canvas remains fully interactive while you manipulate section parameters.</p>
         
         <h3>Managing the Palette Workspace</h3>
         <ul>
-            <li><strong>Docking/Floating:</strong> Click and drag the palette title bar to float it, or slam it against the left/right window edges to lock it alongside your standard AutoCAD Properties or Layer palettes.</li>
+            <li><strong>Docking/Floating:</strong> Click and drag the palette title bar to float it, or snap it against the left/right window edges to lock it alongside your standard AutoCAD Properties or Layer palettes.</li>
             <li><strong>Auto-Hide:</strong> Click the small arrow icon on the palette title bar to collapse the tool into a slim sidebar tab when screen real estate is limited. Hovering over the tab re-opens the suite instantly.</li>
             <li><strong>Persistent State:</strong> The palette retains its layout placement, dimension rules, and active session configurations even if you switch between multiple open drawings (<code>.dwg</code>).</li>
         </ul>
 
-                <h2 id="typical-section-element">Typical Section Element Catalog</h2>
+        <h2 id="typical-section-element">Typical Section Element Catalog</h2>
         <p>Every roadway cross-section is built using modular, parametric structural building blocks called <strong>Typical Section Elements</strong>. These elements represent real-world infrastructure components engineered to interact intelligently with one another.</p>
         <p>The element catalog is organized into functional categories visible directly within the WPF palette. To begin your design workflow, navigate through these groups to select the civil asset your project requires:</p>
         <ul>
             <li><strong>Roadway Geometry:</strong> Travel lanes, shoulders, and median strips.</li>
             <li><strong>Streetscape / Roadside Features:</strong> Sidewalks, pedestrian boulevards, and utility corridors.</li>
-            <li><strong>Earthworks & Drainage:</strong> Curbs, gutters, side slopes, ditches, and daylight boundaries.</li>
-            <li><strong>Barriers & Walls:</strong> Guardrails, retaining structures, and edge protections.</li>
+            <li><strong>Earthworks &amp; Drainage:</strong> Curbs, gutters, side slopes, ditches, and daylight boundaries.</li>
+            <li><strong>Barriers &amp; Walls:</strong> Guardrails, retaining structures, and edge protections.</li>
         </ul>
         <p>Selecting any item from this catalog acts as <strong>Step 1</strong> of the design process, preparing the element to be populated into your active assembly sequence.</p>
 
@@ -231,11 +257,7 @@
         </ul>
         <p>Once your layout sequence is finalized in the composer tree, you are ready to select individual elements and input their specific dimensions in the properties panel.</p>
 
-
-                <!-- ========================================== -->
-        <!-- CONTINUATION OF CHAPTER 2: CORE OPERATION  -->
-        <!-- ========================================== -->
-        <h2 id="element-properties">Element Properties & Parametric Control</h2>
+        <h2 id="element-properties">Element Properties &amp; Parametric Control</h2>
         <p>Once a structural component is loaded into the Assembly Composer, its dimensional and engineering attributes are exposed within the <strong>Element Properties Grid</strong>. Adjusting these values allows for real-time manipulation of the geometric assembly before vector conversion inside AutoCAD.</p>
         <p>Modifying properties establishes dynamic rules for the section generation engine. A comprehensive breakdown of key programmatic properties—including geometric profiles, variable cross-slopes, and material structure depths—is covered in depth within <a href="#roadway-geometry">Chapter 3: Typical Section Elements</a>.</p>
         
@@ -246,13 +268,13 @@
             <li><strong>Cross-Slope Percentages:</strong> Grade metrics defining drainage profiles and crown slopes expressed as geometric percentages (e.g., -2.00%).</li>
         </ul>
 
-        <h2 id="section-placement-options">Section Placement Options & Controls</h2>
-        <p>Before committing your cross-section to your active drawing file (<code>.dwg</code>), the utility provides advanced layout, scale, and detailing controls to format the output data exactly to your firm's drafting styles.</p>
+        <h2 id="section-placement-options">Section Placement Options &amp; Controls</h2>
+        <p>Before committing your cross-section to your active drawing file (<code>.dwg</code>), the Road Section Generator provides advanced layout, scale, and detailing controls to format the output data exactly to your firm's drafting styles.</p>
         
-        <h3>A. Horizontal & Vertical Scaling Matrix</h3>
-        <p>Unlike standard static blocks, the utility features an independent multi-axis scaling engine. Designers can establish an explicit <strong>Horizontal Scale Factor</strong> alongside an independent <strong>Vertical Scale Factor</strong>. This enables seamless generation of vertically exaggerated sections, which are highly critical for evaluating flat drainage catchments, structural utility clearances, or subtle boulevard grade differentials.</p>
+        <h3>A. Horizontal &amp; Vertical Scaling Matrix</h3>
+        <p>Unlike standard static blocks, the Road Section Generator features an independent multi-axis scaling engine. Designers can establish an explicit <strong>Horizontal Scale Factor</strong> alongside an independent <strong>Vertical Scale Factor</strong>. This enables seamless generation of vertically exaggerated sections, which are highly critical for evaluating flat drainage catchments, structural utility clearances, or subtle boulevard grade differentials.</p>
         
-        <h3>B. Material Hatching & Engineering Annotations</h3>
+        <h3>B. Material Hatching &amp; Engineering Annotations</h3>
         <p>You can toggle advanced presentation parameters to prepare the structural section directly for sheet compilation:</p>
         <ul>
             <li><strong>Dynamic Structure Hatching:</strong> Automatically applies contextual AutoCAD hatch patterns (such as standard concrete, asphalt, or compacted earth styles) bounded precisely within the generated cross-section subgrade boundaries.</li>
@@ -262,7 +284,7 @@
         <h3>Step-by-Step Design Workflow</h3>
         <p>To construct, validate, and place a typical roadway section, follow this core sequence within the WPF palette workspace:</p>
         <ol style="line-height: 1.7; margin-left: 20px; margin-top: 10px;">
-            <li><strong>Select the Component:</strong> Navigate the element tree catalog and select your desired civil asset (e.g., <em>Lane, Shoulder, Median, Sidewalk, Curb & Gutter</em>).</li>
+            <li><strong>Select the Component:</strong> Navigate the element tree catalog and select your desired civil asset (e.g., <em>Lane, Shoulder, Median, Sidewalk, Curb &amp; Gutter</em>).</li>
             <li><strong>Populate the Assembly Composer:</strong> Click or assign the selected element to add it directly into the active Assembly Composer staging tree.</li>
             <li><strong>Arrange and Sequence:</strong> Use the positional workspace options within the tree view to rearrange, re-order, or change structural attachment priorities as necessary.</li>
             <li><strong>Inject Parameter Specifications:</strong> Select any stacked element to populate the Properties Grid. Input your exact project design criteria (e.g., lane width, sub-base material depth).</li>
@@ -271,8 +293,7 @@
             <li><strong>Execute CAD Placement:</strong> Click the primary execution command button, then click an insertion coordinate inside your AutoCAD model space viewport to draw clean, layered vector objects instantly.</li>
         </ol>
 
-
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 3: TYPICAL SECTION ELEMENTS        -->
         <!-- ========================================== -->
         <h2 id="roadway-geometry">RoadWay Geometry Elements</h2>
@@ -282,9 +303,7 @@
         <h3 id="lane-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: LANE</h3>
         <p>The <strong>LANE</strong> element creates a parametric travel lane component complete with independent cross-slope controls and up to four distinct, cascading structural pavement layers.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- NOTE: Make sure your image file is saved next to your HTML file with this exact filename -->
             <img src="lane_diagram.png" alt="LANE Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.1: LANE Geometric Width, Cross-Slope, and Stratigraphy Controls</p>
         </div>
@@ -363,16 +382,14 @@
         <p>The <code>Lane Width Override Enabled</code> configuration allows for rapid section adjustments without altering core design templates:</p>
         <ul>
             <li><strong>When set to OFF:</strong> The vector calculation engine strictly utilizes the primary <code>Lane Width</code> variable value (Default: 3.7m) to draw structural links and hatch regions.</li>
-            <li><strong>When set to ON:</strong> The utility completely forces an alternate layout vector pass using the dimensional criteria defined in the <code>Measurement Override</code> field. This is optimal for quickly modeling variable turn-bay lanes, localized road tapers, or custom intersection geometry rules without needing to change standard lane blocks.</li>
+            <li><strong>When set to ON:</strong> The engine completely forces an alternate layout vector pass using the dimensional criteria defined in the <code>Measurement Override</code> field. This is optimal for quickly modeling variable turn-bay lanes, localized road tapers, or custom intersection geometry rules without needing to change standard lane blocks.</li>
         </ul>
 
         <!-- SUB-ELEMENT: SHOULDER -->
         <h3 id="shoulder-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SHOULDER</h3>
         <p>The <strong>SHOULDER</strong> element constructs a flexible roadside structural shoulder. It features an integrated drainage fall slope, layered pavement stratigraphy depths, and smart contextual <strong>Daylight Grade</strong> boundaries that can target your existing ground or embankment zones.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your shoulder diagram image file as 'shoulder_diagram.png' next to this HTML file -->
             <img src="shoulder_diagram.png" alt="SHOULDER Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.2: SHOULDER Geometry Parameters and Grading Daylights</p>
         </div>
@@ -465,18 +482,14 @@
             <li><strong>Width Overrides:</strong> Enabling <code>Shoulder Width Override Enabled</code> forces the engine to bypass your standard 1.5m platform width value. It drops in your exact <code>Measurement Override</code> threshold values—allowing seamless grading calculations for varying shoulder widths along constraints like bridge touch-downs or custom pull-out zones.</li>
         </ul>
 
-                <!-- SUB-ELEMENT: MEDIAN -->
+        <!-- SUB-ELEMENT: MEDIAN -->
         <h3 id="median-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: MEDIAN</h3>
         <p>The <strong>MEDIAN</strong> element provides a smart, multi-configuration structural barrier or island separating opposing directions of traffic. This component can switch dynamically between two structural design states: a paved structural corridor (<strong>Flush Mode</strong>) or an elevated island assembly (<strong>Raised Mode</strong>).</p>
 
-        <!-- ========================================== -->
-        <!-- CONFIGURATION MODE 1: FLUSH MEDIAN         -->
-        <!-- ========================================== -->
         <h4 style="color: #222; margin-top: 25px; font-size: 1.1em;">🔴 Mode 1: Flush Paved Median Configuration</h4>
         <p>When <code>Median Mode</code> is set to <strong>Flush</strong>, the tool builds a flat, structurally paved zone. This setup includes full subsurface pavement course layers and an option to deploy a concrete center median safety barrier.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'median_flush_diagram.png' -->
             <img src="median_flush_diagram.png" alt="Flush Median Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.3a: Parametric Profiles for Flush Median Layouts with Safety Barrier Option</p>
         </div>
@@ -548,39 +561,12 @@
             </tbody>
         </table>
 
-        <!-- ========================================== -->
-        <!-- CONFIGURATION MODE 2: RAISED MEDIAN        -->
-        <!-- ========================================== -->
         <h4 style="color: #222; margin-top: 35px; font-size: 1.1em;">🔵 Mode 2: Raised Crowned Median Configuration</h4>
         <p>When <code>Median Mode</code> is set to <strong>Raised</strong>, the engine modifies its architectural script to generate a classic raised concrete or green landscape center island profile featuring split width and cross-slope settings on either side of the assembly crown line.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'median_raised_diagram.png' -->
             <img src="median_raised_diagram.png" alt="Raised Median Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.3b: Geometric Parameters for Raised Crowned Median Layouts</p>
-        </div>
-
-        <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
-            <thead>
-                <tr style="background-color: #f6f8fa; border-bottom: 2px solid #eaeaea;">
-                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 30%;">Property Field</th>
-                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 15%;">Default Value</th>
-                    <th style="padding: 10px; border: 1px solid #eaeaea; width: 15%;">Unit Type</th>
-                    <th style="padding: 10px; border: 1px solid #eaeaea;">Engineering Functional Description</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Median Mode</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>Raised</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Dropdown List</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Determines the architectural form of the subassembly. Toggle to <strong>Raised</strong> to activate crowned island parameters.</td>
-                </tr>
-                <tr style="background-color: #fafbfc;">
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Left Width</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>1.5</code></td>
-
-               <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.3b: Geometric Parameters for Raised Crowned Median Layouts</p>
         </div>
 
         <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
@@ -632,9 +618,6 @@
             </tbody>
         </table>
 
-        <!-- ========================================== -->
-        <!-- CORE GLOBAL MEDIAN OVERRIDES               -->
-        <!-- ========================================== -->
         <h4 style="color: #222; margin-top: 30px; font-size: 1.05em;">⚙️ Global Median Width Override Logic</h4>
         <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -661,13 +644,11 @@
             </tbody>
         </table>
 
-                    <!-- SUB-ELEMENT: CURB/GUTTER -->
+        <!-- SUB-ELEMENT: CURB/GUTTER -->
         <h3 id="curb-gutter-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: CURB &amp; GUTTER</h3>
         <p>The <strong>CURB_GUTTER</strong> element builds a high-fidelity, parametric concrete edge drainage profile. It structures a combined catch gutter and structural barrier wall complete with independent back-of-curb aggregate sub-base extensions. This element acts as the critical hydraulic transition boundary between driving lanes and roadside streetscape features.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'curb_gutter_diagram.png' next to this HTML file -->
             <img src="curb_gutter_diagram.png" alt="Curb and Gutter Dimensions Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.4: Parametric Dimensional Vector Map (Dim A through Dim F)</p>
         </div>
@@ -751,9 +732,7 @@
         <h3>🛠️ Advanced Structural Modeling Note</h3>
         <p>By adjusting variables <code>Dim A</code> through <code>Dim F</code>, engineers can dynamically modify vectors to recreate localized public works municipal standards. Setting <code>Dim B</code> (Gutter Width) to 0, for instance, allows the vector layout module to draw a seamless <strong>Barrier/Vertical Curb</strong> directly against the driving lane boundary without generating an apron link.</p>
 
-            
-
-               <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- STREETSCAPE / ROADSIDE FEATURES            -->
         <!-- ========================================== -->
         <h2 id="streetscape-road-side-features">Streetscape / Roadside Features</h2>
@@ -764,7 +743,6 @@
         <p>The <strong>PATHWAY</strong> element models pedestrian sidewalks, shared-use paths, or urban cycle tracks. It features independent structural pavement depth parameters alongside integrated <strong>Buffer Width</strong> margins on both edges to ensure clean clearance tracking away from curbs or property boundaries.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'pathway_diagram.png' next to this HTML file -->
             <img src="pathway_diagram.png" alt="PATHWAY Dimensional Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.5: PATHWAY Platform Geometry and Variable Left/Right Clearance Buffers</p>
         </div>
@@ -842,16 +820,11 @@
             </tbody>
         </table>
 
-          <h3>🛠️ Advanced Structural Modeling Note</h3>
-        <p>By adjusting variables <code>Dim A</code> through <code>Dim F</code>, engineers can dynamically modify vectors to recreate localized public works municipal standards. Setting <code>Dim B</code> (Gutter Width) to 0, for instance, allows the vector layout module to draw a seamless <strong>Barrier/Vertical Curb</strong> directly against the driving lane boundary without generating an apron link.</p>
-
-                    <!-- SUB-ELEMENT: BOULEVARD -->
+        <!-- SUB-ELEMENT: BOULEVARD -->
         <h3 id="boulevard-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BOULEVARD</h3>
         <p>The <strong>BOULEVARD</strong> element constructs linear green landscaping ribbons, grass verges, or utility strip voids alongside roadway channels. It applies a uniform fill material profile (such as topsoil or brick pavers) across its design width canvas.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your boulevard diagram image file as 'boulevard_diagram.png' next to this HTML file -->
             <img src="boulevard_diagram.png" alt="BOULEVARD Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.6: BOULEVARD Structural Width, Cross-Slope, and Planting Layer Fill Depths</p>
         </div>
@@ -908,10 +881,7 @@
             </tbody>
         </table>
 
-   <h3>Parametric Property Matrix</h3>
-        <p>The table below outlines the structural properties exposed within the control grid when a BOULEVARD component is actively selected:</p>
-
-             <!-- SUB-ELEMENT: EARTHWORK BUFFER -->
+        <!-- SUB-ELEMENT: EARTHWORK BUFFER -->
         <h3 id="buffer-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BUFFER (Grading Margin)</h3>
         <p>This configuration of the <strong>BUFFER</strong> element acts as a clear grading margin or right-of-way flat tolerance zone before initiating heavy side slopes or embankment structures.</p>
 
@@ -965,28 +935,22 @@
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Name</strong></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><code>MIN</code></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Alphanumeric</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">The tree node node naming identifier mapped directly into the composer workstation stream.</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">The tree node naming identifier mapped directly into the composer workstation stream.</td>
                 </tr>
             </tbody>
         </table>
 
-               <h3>🛠️ Advanced Structural Modeling Note</h3>
-        <p>By adjusting variables <code>Dim A</code> through <code>Dim F</code>, engineers can dynamically modify vectors to recreate localized public works municipal standards. Setting <code>Dim B</code> (Gutter Width) to 0, for instance, allows the vector layout module to draw a seamless <strong>Barrier/Vertical Curb</strong> directly against the driving lane boundary without generating an apron link.</p>
-
-
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- EARTHWORKS & DRAINAGE                      -->
         <!-- ========================================== -->
         <h2 id="earthworks-drainage">Earthworks &amp; Drainage Elements</h2>
         <p>Earthworks and Drainage elements model structural grading transitions, embankment protections, and dynamic benching systems. These components allow your assembly corridor to step, profile, or slope safely down or up to target daylight interfaces.</p>
 
-                 <!-- SUB-ELEMENT: SIDE_SLOPE -->
+        <!-- SUB-ELEMENT: SIDE_SLOPE -->
         <h3 id="side-slope-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SIDE_SLOPE (Daylight Grading)</h3>
-        <p>The <strong>SIDE_SLOPE</strong> subassembly acts as the primary daylighting utility for your design corridor. It projects a grading link outward at an explicit horizontal-to-vertical ratio to tie the outer edge of your roadway or streetscape features smoothly back into existing ground boundaries.</p>
+        <p>The <strong>SIDE_SLOPE</strong> subassembly acts as the primary daylighting component for your design corridor. It projects a grading link outward at an explicit horizontal-to-vertical ratio to tie the outer edge of your roadway or streetscape features smoothly back into existing ground boundaries.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your side slope diagram image file as 'side_slope_diagram.png' next to this HTML file -->
             <img src="side_slope_diagram.png" alt="SIDE_SLOPE Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.8: SIDE_SLOPE Grading Targets in Cut vs. Fill Structural States</p>
         </div>
@@ -1037,16 +1001,12 @@
             <li><strong>Fill Layout State:</strong> The slope vector projects downwards at your assigned <code>Slope Ratio</code> (e.g., dropping 1 meter vertically for every 3 meters advanced horizontally).</li>
             <li><strong>Cut Layout State:</strong> The slope vector flips direction, climbing upwards at the exact same ratio threshold to smoothly map embankment cuts without requiring separate subassembly nodes.</li>
         </ul>
-    
-            
-            
-            <!-- SUB-ELEMENT: DITCH -->
+
+        <!-- SUB-ELEMENT: DITCH -->
         <h3 id="ditch-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: DITCH (Drainage Channel)</h3>
         <p>The <strong>DITCH</strong> element models a parametric trapezoidal stormwater drainage channel alongside the roadway corridor. It features independent control links for a flat ditch invert floor width, explicit channel cut depths, and unique side slopes to route run-off safely away from the structural subgrade layers.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your ditch diagram image file as 'ditch_diagram.png' next to this HTML file -->
             <img src="ditch_diagram.png" alt="DITCH Drainage Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.7: DITCH Trapezoidal Invert Width, Channel Cut Depths, and Side Slopes</p>
         </div>
@@ -1097,7 +1057,7 @@
             </tbody>
         </table>
 
-  <!-- SUB-ELEMENT: BENCH -->
+        <!-- SUB-ELEMENT: BENCH -->
         <h3 id="bench-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BENCH (Benching Grading)</h3>
         <p>The <strong>BENCH</strong> subassembly provides advanced, multi-tier slope configurations for steep deep-cut excavations or heavy structural embankments. It calculates vertical profile bounds to automatically insert safety steps or catchment shelves based on design elevation thresholds.</p>
 
@@ -1167,7 +1127,6 @@
         <p>The <strong>BERM</strong> element generates an elevated trapezoidal fill barrier or landscape mound profile. It is commonly implemented for screening, acoustic dampening, or redirecting stormwater runoff paths alongside rights-of-way.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'berm_diagram.png' next to this HTML file -->
             <img src="berm_diagram.png" alt="BERM Earthwork Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.6: BERM Structural Footprint, Heights, and Infill Slopes</p>
         </div>
@@ -1208,27 +1167,6 @@
                 </tr>
                 <tr>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Topsoil Thickness</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>0.0",</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Vertical thickness course allocation for topsoil finishes. Set to 0.0 to generate a completely uniform earthen structural core.</td>
-                </tr>
-                <tr style="background-color: #fafbfc;">
- plateau flat link.</td>
-                </tr>
-                <tr>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Foreslope</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>1:2</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Ratio (V:H)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">The vertical-to-horizontal slope ratio tracking up the ascending front face of the berm structure.</td>
-                </tr>
-                <tr style="background-color: #fafbfc;">
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Backslope</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>1:2</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Ratio (V:H)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">The vertical-to-horizontal slope ratio tracking down the descending back face link to tie down to grade.</td>
-                </tr>
-                <tr>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Topsoil Thickness</strong></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><code>0.0</code></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Vertical thickness course allocation for topsoil finishes. Set to 0.0 to generate a completely uniform earthen structural core.</td>
@@ -1242,21 +1180,17 @@
             </tbody>
         </table>
 
-      
-
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- BARRIERS, WALLS & MISC                     -->
         <!-- ========================================== -->
         <h2 id="barriers-walls-misc">Barriers, Walls &amp; Misc Elements</h2>
         <p>Barriers, Walls and Miscellaneous elements allow designers to integrate rigid structural features when grade requirements or space limitations prevent typical flat slopes. These tools are critical for urban grade separation and roadside hazard protection.</p>
 
-        
         <!-- SUB-ELEMENT: BARRIER -->
         <h3 id="barrier-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BARRIER (New Jersey Safety Shape)</h3>
         <p>The <strong>BARRIER</strong> subassembly builds a high-fidelity parametric median or roadside safety barrier modeled after the standard New Jersey profile. It uses a three-stage vertical lift and three variable horizontal spans to generate the exact sloped crash-attenuation concrete shoulders required by transit authorities.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'nj_barrier_diagram.png' next to this HTML file -->
             <img src="nj_barrier_diagram.png" alt="New Jersey Barrier Dimensional Map" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.8: New Jersey Shape Vertical Lift Heights and Sloped Width Parameters</p>
         </div>
@@ -1319,12 +1253,11 @@
             </tbody>
         </table>
 
-<!-- SUB-ELEMENT: RETAINING_WALL -->
+        <!-- SUB-ELEMENT: RETAINING_WALL -->
         <h3 id="retaining-wall-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: RETAINING_WALL</h3>
         <p>The <strong>RETAINING_WALL</strong> element generates a parametric structural T-shaped cantilever concrete retaining structure. It exposes precise structural boundary nodes to control structural concrete thickness, footing projections, and front sub-grade embedment lines alongside a built-in earth-backfill slope modifier.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'retaining_wall_diagram.png' next to this HTML file -->
             <img src="retaining_wall_diagram.png" alt="Retaining Wall Structural Map" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.7: Cantilever Structural Dimensions, Foundation Projections, and Backfill Slope Targets</p>
         </div>
@@ -1388,7 +1321,7 @@
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Embedment Depth</strong></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><code>1.0</code></td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Vertical calculation distance the footing base sits buried beneath the low side finished finish grade line for frost cover compliance.</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">Vertical calculation distance the footing base sits buried beneath the low side finished grade line for frost cover compliance.</td>
                 </tr>
                 <tr>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Fill Depth</strong></td>
@@ -1416,13 +1349,12 @@
                 </tr>
             </tbody>
         </table>
-            
+
         <!-- SUB-ELEMENT: PROPERTY_LINE -->
         <h3 id="property-line-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: PROPERTY LINE &amp; REFERENCE AXIS</h3>
-        <p>The <strong>PROPLN</strong> element drops flexible reference vectors, right-of-way (ROW) lines, or road centerlines directly into your section view layout. It includes smart multi-line state configurations that let draftsmen toggle between a single control axis or an dual-boundary envelope mapping both left and right property boundaries simultaneously.</p>
+        <p>The <strong>PROPLN</strong> element drops flexible reference vectors, right-of-way (ROW) lines, or road centerlines directly into your section view layout. It includes smart multi-line state configurations that let draftsmen toggle between a single control axis or a dual-boundary envelope mapping both left and right property boundaries simultaneously.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'property_line_diagram.png' next to this HTML file -->
             <img src="property_line_diagram.png" alt="Property Line and Reference Axis Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.9: Reference Line Layout Modality (Single Axis vs. Spaced Multi-Line Corridor Envelopes)</p>
         </div>
@@ -1430,7 +1362,6 @@
         <h3>Parametric Property Matrix</h3>
         <p>The tables below outline the properties exposed within the control grid when a PROPERTY LINE component is active:</p>
 
-        <!-- GROUP 1: GLOBAL CONTROL VARIABLES -->
         <h4 style="color: #333; margin-top: 20px; font-size: 1.05em; background: #f6f8fa; padding: 6px; border-left: 3px solid #0366d6;">🌐 Core &amp; Global Layout Configurations</h4>
         <table style="width: 100%; border-collapse: collapse; margin: 10px 0 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -1499,7 +1430,6 @@
             </tbody>
         </table>
 
-        <!-- GROUP 2: LEFT LINE OVERRIDES -->
         <h4 style="color: #333; margin-top: 25px; font-size: 1.05em; background: #f6f8fa; padding: 6px; border-left: 3px solid #e06c75;">🔴 Left Boundary Parameter Modifiers</h4>
         <p style="font-size: 0.9em; color: #666; margin-bottom: 5px;">These properties activate explicitly to drive layout geometry on the left side when <code>Line Quantity</code> is toggled to 2:</p>
         <table style="width: 100%; border-collapse: collapse; margin: 5px 0 20px 0; font-size: 0.95em; text-align: left;">
@@ -1521,31 +1451,8 @@
                 <tr style="background-color: #fafbfc;">
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Line Offset X / Y</strong></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;">Fine position translations to offset the left vector path.</td>
-                </tr>
-                <tr>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Text Rotation</strong></td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><code>90</code></td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;">Degrees (°)</td>
-h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</th>
-                    <th style="padding: 8px; border: 1px solid #eaeaea; width: 15%;">Default Value</th>
-                    <th style="padding: 8px; border: 1px solid #eaeaea; width: 15%;">Unit Type</th>
-                    <th style="padding: 8px; border: 1px solid #eaeaea;">Functional Role Description</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Line Length</strong></td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><code>5</code></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;">Vertical drawing length of the left side boundary vector block.</td>
-                </tr>
-                <tr style="background-color: #fafbfc;">
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Line Offset X / Y</strong></td>
-                    <td style="padding: 8px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Fine position translations to offset the left vector path.</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Fine position translations to offset the left vector path.</td>
                 </tr>
                 <tr>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Text Rotation</strong></td>
@@ -1556,8 +1463,8 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
                 <tr style="background-color: #fafbfc;">
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Text Offset X / Y</strong></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Numeric Value</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Independent horizontal/vertical annotation micro-offsets for the left channel data string.</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Numeric Value</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Independent horizontal/vertical annotation micro-offsets for the left channel data string.</td>
                 </tr>
                 <tr>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Left Name</strong></td>
@@ -1568,7 +1475,6 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             </tbody>
         </table>
 
-        <!-- GROUP 3: RIGHT LINE OVERRIDES -->
         <h4 style="color: #333; margin-top: 25px; font-size: 1.05em; background: #f6f8fa; padding: 6px; border-left: 3px solid #98c379;">🟢 Right Boundary Parameter Modifiers</h4>
         <p style="font-size: 0.9em; color: #666; margin-bottom: 5px;">These properties activate explicitly to drive layout geometry on the right side when <code>Line Quantity</code> is toggled to 2:</p>
         <table style="width: 100%; border-collapse: collapse; margin: 5px 0 20px 0; font-size: 0.95em; text-align: left;">
@@ -1590,8 +1496,8 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
                 <tr style="background-color: #fafbfc;">
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Right Line Offset X / Y</strong></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Meters (m)</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Fine position translations to offset the right vector path.</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Meters (m)</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Fine position translations to offset the right vector path.</td>
                 </tr>
                 <tr>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Right Text Rotation</strong></td>
@@ -1600,25 +1506,25 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
                     <td style="padding: 8px; border: 1px solid #eaeaea;">Angular rotation threshold (90° vertical or 0° horizontal) for the right-side text.</td>
                 </tr>
                 <tr style="background-color: #fafbfc;">
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Right Text Offset X / Y</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Numeric Value</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Independent horizontal/vertical annotation micro-offsets for the right channel data string.</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Right Text Offset X / Y</strong></td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;"><code>0</code> / <code>0</code></td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Numeric Value</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Independent horizontal/vertical annotation micro-offsets for the right channel data string.</td>
                 </tr>
                 <tr>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><strong>Right Name</strong></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;"><code>PROP LINE R</code></td>
                     <td style="padding: 8px; border: 1px solid #eaeaea;">Alphanumeric</td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Text entity string assigned explicitly to label the right boundary marker layout path.</td>
+                    <td style="padding: 8px; border: 1px solid #eaeaea;">Text entity string assigned explicitly to label the right boundary marker layout path.</td>
                 </tr>
             </tbody>
         </table>
+
         <!-- SUB-ELEMENT: NULL_ELEMENT -->
         <h3 id="null-element-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: NULL ELEMENT (Structural Offset)</h3>
         <p>The <strong>NULL_ELEMENT</strong> serves as a non-rendering geometric placeholder node within the Assembly Composer tree hierarchy. Its primary function is to introduce precise spatial coordinate shifts, allowing subsequent elements to be appended at custom offsets without creating physical drawing lines or material hatch blocks.</p>
 
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'null_element_diagram.png' next to this HTML file -->
             <img src="null_element_diagram.png" alt="Null Element Parametric Link Mapping" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.10: Using Null Nodes to Translate Vector Attachment Coordinates across X and Y Planes</p>
         </div>
@@ -1660,16 +1566,13 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
         <h3>🛠️ Practical Civil Workflow Application</h3>
         <p>A Null Node is exceptionally useful when your streetscape design rules require a sudden structural break. For instance, if a pedestrian walkway must step down significantly in elevation away from a retaining wall cap, but no physical concrete curb is built between them, a Null Element can be placed in the composer tree. Setting the <code>Offset_Y</code> to <code>-0.50</code> allows the subsequent pathway subassembly to generate its pavement vectors at the correct elevation seamlessly.</p>
 
-
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 4: STYLES & CUSTOMIZATION          -->
         <!-- ========================================== -->
         <h2 id="render-style">4.1 Render Style Configuration</h2>
-        <p>The <strong>DaB ANY Typical Section Utility</strong> features a highly adaptive parametric presentation rendering engine. Rather than producing flat, static geometry, the utility allows designers to change the visual composition mode of cross-sections prior to generating them in AutoCAD. This optimization ensures that whether you are drafting technical structural plans or high-end urban design exhibits, the output is formatted instantly to your drafting criteria.</p>
+        <p>The <strong>Road Section Generator</strong> features a highly adaptive parametric presentation rendering engine. Rather than producing flat, static geometry, the application allows designers to change the visual composition mode of cross-sections prior to generating them in AutoCAD. This optimization ensures that whether you are drafting technical structural plans or high-end urban design exhibits, the output is formatted instantly to your drafting criteria.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your render style diagram graphic as 'render_style_display.png' next to this HTML file -->
             <img src="render_style_display.png" alt="Render Style Configuration Interface Options" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.1: Selection Modality for Wireframe, Material Detail, and Realistic Solid Modes</p>
         </div>
@@ -1688,7 +1591,7 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
         </div>
 
         <h3>🏗️ Automated Layer Suffix Scribing Architecture</h3>
-        <p>To adhere to strict CAD infrastructure standards and prevent project file contamination, the utility implements an automated programmatic suffix protocol. When vectors are pushed into model space, the engine appends a specific three-letter abbreviation tracking code to the end of every generated layer name based on the active selection:</p>
+        <p>To adhere to strict CAD infrastructure standards and prevent project file contamination, the Road Section Generator implements an automated programmatic suffix protocol. When vectors are pushed into model space, the engine appends a specific three-letter abbreviation tracking code to the end of every generated layer name based on the active selection:</p>
 
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -1723,16 +1626,11 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
 
         <p>This strict suffix separation mechanism gives CAD managers total control over the drawing. By organizing elements this way, you can easily toggle layers on or off using standard AutoCAD freeze commands, or map distinct pen line weights inside your corporate Plot Style Tables (<code>.ctb</code> / <code>.stb</code>) without messing up your main project layers.</p>
 
-
-                    <!-- ========================================== -->
-        <!-- SECTION 4.2: MATERIAL STYLE                -->
-        <!-- ========================================== -->
+        <!-- SECTION 4.2: MATERIAL STYLE -->
         <h2 id="material-style">4.2 Material Style Matrix Manager</h2>
-        <p>The <strong>Material Style Manager</strong> is an advanced configuration workstation accessed via an independent utility window. This interface hosts a smart interactive data schema matrix that maps raw assembly design layers directly to production-ready AutoCAD drafting styles. Within this dashboard, designers can assign target layer namespaces, select structural hatching patterns, adjust rendering scales, and force explicit color indices.</p>
+        <p>The <strong>Material Style Manager</strong> is an advanced configuration workstation accessed via an independent dialog window. This interface hosts a smart interactive data schema matrix that maps raw assembly design layers directly to production-ready AutoCAD drafting styles. Within this dashboard, designers can assign target layer namespaces, select structural hatching patterns, adjust rendering scales, and force explicit color indices.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'material_style_dialog.png' next to this HTML file -->
             <img src="material_style_dialog.png" alt="Material Style Configuration Dialog Grid Interface" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.2: Material Style Mapping DataGrid and Interface Properties Matrix</p>
         </div>
@@ -1780,15 +1678,11 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             <li><strong>Finalizing Preferences:</strong> Click the semi-bold green <strong>APPLY &amp; CLOSE</strong> button to write preferences directly to active application parameters, allowing you to run your drawing pass instantly.</li>
         </ul>
 
-                    <!-- ========================================== -->
-        <!-- SECTION 4.3: ANNOTATION STYLE              -->
-        <!-- ========================================== -->
+        <!-- SECTION 4.3: ANNOTATION STYLE -->
         <h2 id="annotation-style">4.3 Annotation Style Configuration</h2>
         <p>The <strong>Annotation Style</strong> dashboard manages automated engineering callouts, dimensional vectors, cross-slopes, and element tags generated alongside your cross-section profiles. By standardizing these parameters within the WPF palette, the engine ensures clean, consistent sheet annotations that comply with corporate and municipal drafting standards without manual leader styling.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image as 'annotation_style_settings.png' next to this HTML file -->
             <img src="annotation_style_settings.png" alt="Annotation Style Settings Management Workspace" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.3: Global Annotation Size, Dimension Visibility, and Placement Controls</p>
         </div>
@@ -1835,15 +1729,11 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             <li><strong>Scale Alignment:</strong> Always align your <code>Global Size</code> attribute with your anticipated model viewport ratio before hitting your vector pass button to prevent over-scaled callouts from overlapping drawing features.</li>
         </ul>
 
-                <!-- ========================================== -->
-        <!-- SECTION 4.4: SUPPLEMENTAL ELEMENTS         -->
-        <!-- ========================================== -->
+        <!-- SECTION 4.4: SUPPLEMENTAL ELEMENTS -->
         <h2 id="supplemental-elements">4.4 Supplemental Elements &amp; Entourage Assets</h2>
-        <p>The <strong>Supplemental Elements</strong> framework acts as an entourage decoration engine. This utility allows designers to populate core section assemblies with scale-accurate context objects—such as vehicles, trees, utilities, and pedestrians. This asset pipeline uses a dual-rendering approach: referencing raster images for fast generation inside the interactive preview canvas, while linking to native external AutoCAD block drawings (<code>.dwg</code>) for precise vector insertion into model space.</p>
+        <p>The <strong>Supplemental Elements</strong> framework acts as an entourage decoration engine. This feature allows designers to populate core section assemblies with scale-accurate context objects—such as vehicles, trees, utilities, and pedestrians. This asset pipeline uses a dual-rendering approach: referencing raster images for fast generation inside the interactive preview canvas, while linking to native external AutoCAD block drawings (<code>.dwg</code>) for precise vector insertion into model space.</p>
 
-        <!-- Dynamic Visual Diagram Reference -->
         <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <!-- Save your image snippet as 'supplemental_elements_panel.png' next to this HTML file -->
             <img src="supplemental_elements_panel.png" alt="Supplemental Element Selection and Property Sliders" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
             <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.4: Supplemental Block Asset Library and Translation Slider Grid</p>
         </div>
@@ -1938,18 +1828,15 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             <li><strong>Instant Previews:</strong> Moving spatial transformation sliders updates the underlying WPF image layer immediately, allowing you to visually position street lights or bike lanes before executing the final AutoCAD vector pass.</li>
         </ul>
 
-      
-            <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 5: LIVE PREVIEW WORKSTATION        -->
         <!-- ========================================== -->
         <h2>Chapter 5: Live Preview Workstation</h2>
         
-        <!-- SECTION 5.1 -->
         <h3 id="live-preview-window">5.1 Live Preview Window</h3>
         <p>The <strong>Live Preview Window</strong> is an advanced, decoupled WPF presentation window that acts as a real-time geometry validation sandbox. Directly synchronized with the primary AutoCAD palette set, this window instantly renders your modular section blocks as they are being stacked, re-ordered, and customized inside the Assembly Composer.</p>
         <p>The primary purpose of the Live Preview workspace is to allow civil engineers and urban planners to interactively evaluate cross-section modifications on the fly—providing an instant visual safety loop before committing vector objects, blocks, or heavy material hatches to your active AutoCAD drawing template (<code>.dwg</code>).</p>
 
-        <!-- SECTION 5.2 -->
         <h3 id="view-mode">5.2 View Mode Variations</h3>
         <p>The Live Preview interface exposes three specialized presentation display settings to control the visual rendering of the active workspace corridor assembly. Toggling between these modes changes how core subassembly structure hashes are processed and determines how advanced entourage assets are rendered on the preview screen:</p>
 
@@ -1982,7 +1869,6 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
 
         <p>By shifting styles between these three states, designers can rapidly switch their workstation focus from verifying raw geometric slopes over to reviewing presentation exhibits or validating technical construction pattern depths inside a single environment.</p>
 
-                    <!-- SECTION: THEME -->
         <h3 id="theme">Theme</h3>
         <p>The <strong>Theme</strong> setting dictates the environmental backdrop of the interactive preview panel canvas. This function allows users to test geometric visibility across diverse color profiles, simulating everything from a blank CAD model space up to a rich, photorealistic design exhibit. The dashboard provides four distinct background rendering scripts:</p>
 
@@ -2015,19 +1901,16 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             </tbody>
         </table>
 
-                    <!-- SECTION: TEXT COLOR -->
         <h3 id="text-color">Text Color</h3>
-        <p>The <strong>Text Color</strong> setting governs the presentation color applied to all displayed annotation labels, cross-slope percentages, offsets, and element strings within the preview canvas. To ensure visibility against any of the background themes, the utility provides two color allocation mechanisms:</p>
+        <p>The <strong>Text Color</strong> setting governs the presentation color applied to all displayed annotation labels, cross-slope percentages, offsets, and element strings within the preview canvas. To ensure visibility against any of the background themes, the application provides two color allocation mechanisms:</p>
         <ul>
             <li><strong>Predefined Selection Options:</strong> A dropdown list of standard engineering colors (such as white, black, red, yellow, and blue) for rapid contrast correction.</li>
             <li><strong>Custom Color Mixer:</strong> An integrated color tuning palette that allows users to mix custom RGB values or input explicit hex codes. This ensures that presentation text can be perfectly matched to corporate branding standards or municipal document styling guidelines.</li>
         </ul>
 
-        <!-- SECTION: FONT -->
         <h3 id="font">Font</h3>
         <p>The <strong>Font</strong> customization tool manages the text typeface across the entire interactive preview viewport. The application hooks directly into your system font registry to expose a wide variety of font selections, ranging from clean modern technical interfaces (like <em>Segoe UI</em>, <em>Arial</em>, or <em>Helvetica</em>) to traditional CAD-styled drafting fonts, giving you total typographic control over your design graphics.</p>
 
-        <!-- SECTION: TICK STYLE -->
         <h3 id="text-style">Tick Style</h3>
         <p>The <strong>Tick Style</strong> property dictates the visual termination graphic used for annotation leader lines and dimension bounds within the preview canvas. Designers can toggle between four predefined engineering options to align the preview's terminal graphics with their intended paper space presentation look:</p>
 
@@ -2058,20 +1941,18 @@ h style="padding: 8px; border: 1px solid #eaeaea; width: 30%;">Property Field</t
             </tbody>
         </table>
 
-        <!-- SECTION: EXPORT -->
         <h3 id="export">Export</h3>
-        <p>The <strong>Export</strong> utility features a high-performance image capture framework that lets you save your active cross-section layout directly from the preview workspace. Rather than using slow CAD capture routines, clicking this tool automatically extracts the fully rendered scene into an external, high-resolution image file (such as a <code>.png</code> or <code>.jpg</code> asset).</p>
+        <p>The <strong>Export</strong> feature provides a high-performance image capture framework that lets you save your active cross-section layout directly from the preview workspace. Rather than using slow CAD capture routines, clicking this tool automatically extracts the fully rendered scene into an external, high-resolution image file (such as a <code>.png</code> or <code>.jpg</code> asset).</p>
         <p>This automated engine outputs all configured layer fills, material hatch configurations, custom background imagery styles, and nested entourage elements with absolute clarity. It is designed to allow engineers to rapidly gather clean presentation graphics for project design memos, client pitch decks, or environmental impact assessment manuals without needing to run vector generation passes inside AutoCAD first.</p>
 
-
-                <!-- ========================================== -->
+        <!-- ========================================== -->
         <!-- CHAPTER 6: AUTOCAD SECTION                 -->
         <!-- ========================================== -->
         <h2 id="generate-section">Chapter 6: AutoCAD Section Generation</h2>
         <p>The <strong>Generate AutoCAD Section</strong> routine is the final execution stage of your design workflow. Clicking this primary command button processes your custom parametric input script and translates it directly into clean, native AutoCAD vector objects, layered hatch blocks, and dimension entities inside your active drawing file (<code>.dwg</code>).</p>
         
         <h3>⚙️ Multi-Axis Compilation Engine</h3>
-        <p>When execution is initialized, the plug-in reads and builds the physical assembly geometry by compiling three major configuration systems managed in previous sections:</p>
+        <p>When execution is initialized, the plug-in reads and builds the physical assembly geometry by compiling four major configuration systems managed in previous sections:</p>
         <ul>
             <li><strong>Assembly Tree Architecture:</strong> The geometric arrangement and stacking sequence of civil components are parsed directly from your configured <a href="#assembly-composer">Assembly Composer</a> matrix.</li>
             <li><strong>Independent Axis Scaling:</strong> The horizontal and vertical drawing lengths are multiplied explicitly by the <strong>Scale X (Horizontal Scale Factor)</strong> and <strong>Scale Y (Vertical Scale Factor)</strong> variables defined within the <a href="#section-placement-options">Section Placement Options</a> framework. This allows you to generate vertically exaggerated profiles instantly.</li>
