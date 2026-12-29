@@ -35,6 +35,17 @@
         
         /* Miscellaneous Alerts */
         .construction-box { background: #fff8dc; border-left: 4px solid #ffb900; padding: 15px; margin: 15px 0; border-radius: 4px; color: #856404; font-weight: 500; }
+
+        .element-diagram { margin: 20px 0; text-align: center; }
+        .element-diagram img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+        .element-diagram figcaption { margin-top: 8px; color: #586069; font-size: 0.875rem; }
+
+        @media (max-width: 900px) {
+            body { display: block; }
+            nav { position: static; width: 100%; height: auto; }
+            main { width: auto; max-width: none; margin: 0; padding: 24px 16px; border-radius: 0; overflow-wrap: anywhere; }
+            main table { display: block; overflow-x: auto; overflow-wrap: normal; }
+        }
     </style>
 
     <!-- Automated Scroll-to-Top Logic Execution Script -->
@@ -303,10 +314,10 @@
         <h3 id="lane-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: LANE</h3>
         <p>The <strong>LANE</strong> element creates a parametric travel lane component complete with independent cross-slope controls and up to four distinct, cascading structural pavement layers.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="lane_diagram.png" alt="LANE Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.1: LANE Geometric Width, Cross-Slope, and Stratigraphy Controls</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/lane.png" alt="Lane width, cross-slope, and four pavement layers" width="1944" height="955" loading="lazy">
+            <figcaption>Figure 3.1: LANE Geometric Width, Cross-Slope, and Stratigraphy Controls</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the programmatic fields exposed within the Element Properties Grid when a LANE component is actively selected in your Assembly Composer tree:</p>
@@ -389,10 +400,10 @@
         <h3 id="shoulder-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SHOULDER</h3>
         <p>The <strong>SHOULDER</strong> element constructs a flexible roadside structural shoulder. It features an integrated drainage fall slope, layered pavement stratigraphy depths, and smart contextual <strong>Daylight Grade</strong> boundaries that can target your existing ground or embankment zones.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="shoulder_diagram.png" alt="SHOULDER Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.2: SHOULDER Geometry Parameters and Grading Daylights</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/shoulder.png" alt="Shoulder width, pavement layers, and daylight slope" width="2453" height="949" loading="lazy">
+            <figcaption>Figure 3.2: SHOULDER Geometry Parameters and Grading Daylights</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the properties exposed within the control grid when a SHOULDER component is actively modified:</p>
@@ -486,13 +497,13 @@
         <h3 id="median-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: MEDIAN</h3>
         <p>The <strong>MEDIAN</strong> element provides a smart, multi-configuration structural barrier or island separating opposing directions of traffic. This component can switch dynamically between two structural design states: a paved structural corridor (<strong>Flush Mode</strong>) or an elevated island assembly (<strong>Raised Mode</strong>).</p>
 
+        <figure class="element-diagram">
+            <img src="assets/images/median.png" alt="Flush paved and raised median cross-sections side by side" width="2529" height="904" loading="lazy">
+            <figcaption>Figure 3.3: Flush paved and raised crowned median profiles</figcaption>
+        </figure>
+
         <h4 style="color: #222; margin-top: 25px; font-size: 1.1em;">🔴 Mode 1: Flush Paved Median Configuration</h4>
         <p>When <code>Median Mode</code> is set to <strong>Flush</strong>, the tool builds a flat, structurally paved zone. This setup includes full subsurface pavement course layers and an option to deploy a concrete center median safety barrier.</p>
-
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="median_flush_diagram.png" alt="Flush Median Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.3a: Parametric Profiles for Flush Median Layouts with Safety Barrier Option</p>
-        </div>
 
         <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -563,11 +574,6 @@
 
         <h4 style="color: #222; margin-top: 35px; font-size: 1.1em;">🔵 Mode 2: Raised Crowned Median Configuration</h4>
         <p>When <code>Median Mode</code> is set to <strong>Raised</strong>, the engine modifies its architectural script to generate a classic raised concrete or green landscape center island profile featuring split width and cross-slope settings on either side of the assembly crown line.</p>
-
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="median_raised_diagram.png" alt="Raised Median Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.3b: Geometric Parameters for Raised Crowned Median Layouts</p>
-        </div>
 
         <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -648,10 +654,10 @@
         <h3 id="curb-gutter-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: CURB &amp; GUTTER</h3>
         <p>The <strong>CURB_GUTTER</strong> element builds a high-fidelity, parametric concrete edge drainage profile. It structures a combined catch gutter and structural barrier wall complete with independent back-of-curb aggregate sub-base extensions. This element acts as the critical hydraulic transition boundary between driving lanes and roadside streetscape features.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="curb_gutter_diagram.png" alt="Curb and Gutter Dimensions Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.4: Parametric Dimensional Vector Map (Dim A through Dim F)</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/curb%20and%20gutter.png" alt="Curb face, gutter pan, flowline, and sub-base dimensions" width="2222" height="1135" loading="lazy">
+            <figcaption>Figure 3.4: Parametric Dimensional Vector Map (Dim A through Dim F)</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the structural fields exposed within the Element Properties Grid when a CURB_GUTTER component is active. <strong>Note: Dimensional variables for this subassembly utilize Millimeters (mm) for precision detailing.</strong></p>
@@ -742,10 +748,10 @@
         <h3 id="pathway-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: PATHWAY</h3>
         <p>The <strong>PATHWAY</strong> element models pedestrian sidewalks, shared-use paths, or urban cycle tracks. It features independent structural pavement depth parameters alongside integrated <strong>Buffer Width</strong> margins on both edges to ensure clean clearance tracking away from curbs or property boundaries.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="pathway_diagram.png" alt="PATHWAY Dimensional Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.5: PATHWAY Platform Geometry and Variable Left/Right Clearance Buffers</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/pathway.png" alt="Pathway width, side buffers, slope, and pavement layers" width="2148" height="954" loading="lazy">
+            <figcaption>Figure 3.5: PATHWAY Platform Geometry and Variable Left/Right Clearance Buffers</figcaption>
+        </figure>
 
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -824,10 +830,10 @@
         <h3 id="boulevard-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BOULEVARD</h3>
         <p>The <strong>BOULEVARD</strong> element constructs linear green landscaping ribbons, grass verges, or utility strip voids alongside roadway channels. It applies a uniform fill material profile (such as topsoil or brick pavers) across its design width canvas.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="boulevard_diagram.png" alt="BOULEVARD Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.6: BOULEVARD Structural Width, Cross-Slope, and Planting Layer Fill Depths</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/boulevard.png" alt="Boulevard topsoil width, cross-slope, and depth" width="1766" height="568" loading="lazy">
+            <figcaption>Figure 3.6: BOULEVARD Structural Width, Cross-Slope, and Planting Layer Fill Depths</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the structural properties exposed within the control grid when a BOULEVARD component is actively selected:</p>
@@ -950,10 +956,10 @@
         <h3 id="side-slope-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SIDE_SLOPE (Daylight Grading)</h3>
         <p>The <strong>SIDE_SLOPE</strong> subassembly acts as the primary daylighting component for your design corridor. It projects a grading link outward at an explicit horizontal-to-vertical ratio to tie the outer edge of your roadway or streetscape features smoothly back into existing ground boundaries.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="side_slope_diagram.png" alt="SIDE_SLOPE Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.8: SIDE_SLOPE Grading Targets in Cut vs. Fill Structural States</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/sideslope.png" alt="Side slope from the shoulder hinge to the toe" width="2067" height="844" loading="lazy">
+            <figcaption>Figure 3.8: SIDE_SLOPE Grading Targets in Cut vs. Fill Structural States</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the properties exposed within the control grid when a SIDE_SLOPE component is active:</p>
@@ -1006,10 +1012,10 @@
         <h3 id="ditch-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: DITCH (Drainage Channel)</h3>
         <p>The <strong>DITCH</strong> element models a parametric trapezoidal stormwater drainage channel alongside the roadway corridor. It features independent control links for a flat ditch invert floor width, explicit channel cut depths, and unique side slopes to route run-off safely away from the structural subgrade layers.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="ditch_diagram.png" alt="DITCH Drainage Parametric Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.7: DITCH Trapezoidal Invert Width, Channel Cut Depths, and Side Slopes</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/ditch.png" alt="Ditch foreslope, bottom width, depth, and backslope" width="2308" height="808" loading="lazy">
+            <figcaption>Figure 3.7: DITCH Trapezoidal Invert Width, Channel Cut Depths, and Side Slopes</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the properties exposed within the control grid when a DITCH component is actively modified:</p>
@@ -1060,6 +1066,11 @@
         <!-- SUB-ELEMENT: BENCH -->
         <h3 id="bench-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BENCH (Benching Grading)</h3>
         <p>The <strong>BENCH</strong> subassembly provides advanced, multi-tier slope configurations for steep deep-cut excavations or heavy structural embankments. It calculates vertical profile bounds to automatically insert safety steps or catchment shelves based on design elevation thresholds.</p>
+
+        <figure class="element-diagram">
+            <img src="assets/images/bench.png" alt="Bench width, slope, and upper and lower cut or fill grades" width="2271" height="850" loading="lazy">
+            <figcaption>Bench profile showing width, slope, and cut or fill limits</figcaption>
+        </figure>
 
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -1126,10 +1137,10 @@
         <h3 id="berm-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BERM</h3>
         <p>The <strong>BERM</strong> element generates an elevated trapezoidal fill barrier or landscape mound profile. It is commonly implemented for screening, acoustic dampening, or redirecting stormwater runoff paths alongside rights-of-way.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="berm_diagram.png" alt="BERM Earthwork Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.6: BERM Structural Footprint, Heights, and Infill Slopes</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/berm.png" alt="Berm height, top width, foreslope, and backslope" width="2395" height="836" loading="lazy">
+            <figcaption>Figure 3.6: BERM Structural Footprint, Heights, and Infill Slopes</figcaption>
+        </figure>
 
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -1190,10 +1201,10 @@
         <h3 id="barrier-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BARRIER (New Jersey Safety Shape)</h3>
         <p>The <strong>BARRIER</strong> subassembly builds a high-fidelity parametric median or roadside safety barrier modeled after the standard New Jersey profile. It uses a three-stage vertical lift and three variable horizontal spans to generate the exact sloped crash-attenuation concrete shoulders required by transit authorities.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="nj_barrier_diagram.png" alt="New Jersey Barrier Dimensional Map" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.8: New Jersey Shape Vertical Lift Heights and Sloped Width Parameters</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/barrier.png" alt="New Jersey barrier cross-section and key dimensions" width="1730" height="1262" loading="lazy">
+            <figcaption>Figure 3.8: New Jersey Shape Vertical Lift Heights and Sloped Width Parameters</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the properties exposed within the control panel when a BARRIER component is active:</p>
@@ -1257,10 +1268,10 @@
         <h3 id="retaining-wall-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: RETAINING_WALL</h3>
         <p>The <strong>RETAINING_WALL</strong> element generates a parametric structural T-shaped cantilever concrete retaining structure. It exposes precise structural boundary nodes to control structural concrete thickness, footing projections, and front sub-grade embedment lines alongside a built-in earth-backfill slope modifier.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="retaining_wall_diagram.png" alt="Retaining Wall Structural Map" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.7: Cantilever Structural Dimensions, Foundation Projections, and Backfill Slope Targets</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/retaining%20wall.png" alt="Retaining wall stem, toe, heel, and footing dimensions" width="1691" height="1168" loading="lazy">
+            <figcaption>Figure 3.7: Cantilever Structural Dimensions, Foundation Projections, and Backfill Slope Targets</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the structural fields exposed within your Properties Grid when a RETAINING_WALL module is loaded into the assembly tree:</p>
@@ -1354,10 +1365,10 @@
         <h3 id="property-line-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: PROPERTY LINE &amp; REFERENCE AXIS</h3>
         <p>The <strong>PROPLN</strong> element drops flexible reference vectors, right-of-way (ROW) lines, or road centerlines directly into your section view layout. It includes smart multi-line state configurations that let draftsmen toggle between a single control axis or a dual-boundary envelope mapping both left and right property boundaries simultaneously.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="property_line_diagram.png" alt="Property Line and Reference Axis Diagram" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.9: Reference Line Layout Modality (Single Axis vs. Spaced Multi-Line Corridor Envelopes)</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/property%20line.png" alt="Paired property lines with spacing, offsets, and label settings" width="2355" height="1006" loading="lazy">
+            <figcaption>Figure 3.9: Reference Line Layout Modality (Single Axis vs. Spaced Multi-Line Corridor Envelopes)</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The tables below outline the properties exposed within the control grid when a PROPERTY LINE component is active:</p>
@@ -1524,10 +1535,10 @@
         <h3 id="null-element-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: NULL ELEMENT (Structural Offset)</h3>
         <p>The <strong>NULL_ELEMENT</strong> serves as a non-rendering geometric placeholder node within the Assembly Composer tree hierarchy. Its primary function is to introduce precise spatial coordinate shifts, allowing subsequent elements to be appended at custom offsets without creating physical drawing lines or material hatch blocks.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="null_element_diagram.png" alt="Null Element Parametric Link Mapping" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 3.10: Using Null Nodes to Translate Vector Attachment Coordinates across X and Y Planes</p>
-        </div>
+        <figure class="element-diagram">
+            <img src="assets/images/null%20element.png" alt="Null element offsets and insertion point on the coordinate axes" width="1629" height="979" loading="lazy">
+            <figcaption>Figure 3.10: Using Null Nodes to Translate Vector Attachment Coordinates across X and Y Planes</figcaption>
+        </figure>
 
         <h3>Parametric Property Matrix</h3>
         <p>The table below outlines the positioning properties exposed within the control grid when a NULL_ELEMENT component is active:</p>
@@ -1571,11 +1582,6 @@
         <!-- ========================================== -->
         <h2 id="render-style">4.1 Render Style Configuration</h2>
         <p>The <strong>Road Section Generator</strong> features a highly adaptive parametric presentation rendering engine. Rather than producing flat, static geometry, the application allows designers to change the visual composition mode of cross-sections prior to generating them in AutoCAD. This optimization ensures that whether you are drafting technical structural plans or high-end urban design exhibits, the output is formatted instantly to your drafting criteria.</p>
-
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="render_style_display.png" alt="Render Style Configuration Interface Options" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.1: Selection Modality for Wireframe, Material Detail, and Realistic Solid Modes</p>
-        </div>
 
         <h3>The Three Core Vector Rendering Modes</h3>
         <p>The application interface exposes three distinct drawing composition models through its primary presentation settings:</p>
@@ -1630,11 +1636,6 @@
         <h2 id="material-style">4.2 Material Style Matrix Manager</h2>
         <p>The <strong>Material Style Manager</strong> is an advanced configuration workstation accessed via an independent dialog window. This interface hosts a smart interactive data schema matrix that maps raw assembly design layers directly to production-ready AutoCAD drafting styles. Within this dashboard, designers can assign target layer namespaces, select structural hatching patterns, adjust rendering scales, and force explicit color indices.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="material_style_dialog.png" alt="Material Style Configuration Dialog Grid Interface" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.2: Material Style Mapping DataGrid and Interface Properties Matrix</p>
-        </div>
-
         <h3>Interactive Style Grid Columns</h3>
         <p>The core of the dialog workspace uses an interactive, row-by-row data entry grid. Each row matches a subassembly material course with the following attributes:</p>
         
@@ -1682,11 +1683,6 @@
         <h2 id="annotation-style">4.3 Annotation Style Configuration</h2>
         <p>The <strong>Annotation Style</strong> dashboard manages automated engineering callouts, dimensional vectors, cross-slopes, and element tags generated alongside your cross-section profiles. By standardizing these parameters within the WPF palette, the engine ensures clean, consistent sheet annotations that comply with corporate and municipal drafting standards without manual leader styling.</p>
 
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="annotation_style_settings.png" alt="Annotation Style Settings Management Workspace" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.3: Global Annotation Size, Dimension Visibility, and Placement Controls</p>
-        </div>
-
         <h3>Core Customization Parameters</h3>
         <p>The layout engine exposes specific parameter toggles to govern how annotation data labels are rendered inside AutoCAD:</p>
         
@@ -1732,11 +1728,6 @@
         <!-- SECTION 4.4: SUPPLEMENTAL ELEMENTS -->
         <h2 id="supplemental-elements">4.4 Supplemental Elements &amp; Entourage Assets</h2>
         <p>The <strong>Supplemental Elements</strong> framework acts as an entourage decoration engine. This feature allows designers to populate core section assemblies with scale-accurate context objects—such as vehicles, trees, utilities, and pedestrians. This asset pipeline uses a dual-rendering approach: referencing raster images for fast generation inside the interactive preview canvas, while linking to native external AutoCAD block drawings (<code>.dwg</code>) for precise vector insertion into model space.</p>
-
-        <div style="background: #1e1e1e; padding: 20px; border-radius: 6px; text-align: center; margin: 20px 0; border: 1px solid #333;">
-            <img src="supplemental_elements_panel.png" alt="Supplemental Element Selection and Property Sliders" style="max-width: 100%; height: auto; border: 1px solid #444; border-radius: 4px;">
-            <p style="color: #aaa; font-size: 0.85em; margin-top: 10px; margin-bottom: 0; font-family: monospace;">Figure 4.4: Supplemental Block Asset Library and Translation Slider Grid</p>
-        </div>
 
         <h3>📦 Library Catalog Structure</h3>
         <p>Assets are organized within an engineered two-tier directory framework (Category ➔ Sub-Element). The application reads its entourage library directly from the following predefined drawing block databases:</p>
