@@ -74,6 +74,33 @@
         .asset-duplicate { display: block; margin-top: 4px; color: #586069; }
         .appendix-link { margin: 0 0 15px; }
         .appendix-link a { color: #0366d6; font-weight: 700; text-underline-offset: 0.2em; }
+
+        .render-materials th:first-child { width: 14rem; }
+        @media (max-width: 560px) {
+            .render-materials th:first-child { width: 38%; }
+        }
+        .material-preview {
+            display: block;
+            width: fit-content;
+            max-width: 100%;
+            color: #0366d6;
+            font-size: 0.8125rem;
+            line-height: 1.4;
+            text-underline-offset: 0.2em;
+        }
+        .material-preview + .material-preview { margin-top: 8px; }
+        .material-preview img {
+            display: block;
+            width: min(100%, 14rem);
+            height: auto;
+            margin-bottom: 3px;
+            border: 1px solid #a1aab1;
+            border-radius: 3px;
+            box-sizing: border-box;
+            background: repeating-conic-gradient(#eef2f4 0% 25%, #fff 0% 50%) 0 0 / 12px 12px;
+        }
+        .material-preview:focus-visible { outline: 3px solid #0366d6; outline-offset: 3px; }
+        .material-hex { margin-top: 5px; font-size: 0.875rem; }
     </style>
 
     <!-- Automated Scroll-to-Top Logic Execution Script -->
@@ -179,6 +206,7 @@
             </ul>
         </details>
         <p class="appendix-link"><a href="#image-asset-reference">Appendix — Image Asset Reference</a></p>
+        <p class="appendix-link"><a href="#render-materials">Appendix — Render Materials</a></p>
     </nav>
 
     <!-- Main Content Container Frame -->
@@ -4636,6 +4664,1242 @@
                             </a>
                         </td>
                         <td><strong>Truck — Side View</strong><br>A side elevation shows a semi-truck tractor coupled to a long box trailer.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="asset-appendix render-materials" aria-labelledby="render-materials">
+            <h2 id="render-materials">Appendix — Render Materials</h2>
+            <p>Select a texture or color preview to open its full-size PNG.</p>
+            <ul class="asset-category-links" aria-label="Render material categories">
+                <li><a href="#render-materials-asphalt">Asphalt</a></li>
+                <li><a href="#render-materials-base">Base</a></li>
+                <li><a href="#render-materials-concrete">Concrete</a></li>
+                <li><a href="#render-materials-fill">Fill</a></li>
+                <li><a href="#render-materials-grass">Grass</a></li>
+                <li><a href="#render-materials-gravel-road">Gravel Road</a></li>
+                <li><a href="#render-materials-landscape">Landscape</a></li>
+                <li><a href="#render-materials-paving">Paving</a></li>
+                <li><a href="#render-materials-riprap">Riprap</a></li>
+                <li><a href="#render-materials-shrubs">Shrubs</a></li>
+                <li><a href="#render-materials-specialty">Specialty</a></li>
+                <li><a href="#render-materials-subbase">Subbase</a></li>
+                <li><a href="#render-materials-water">Water</a></li>
+            </ul>
+
+            <h3 id="render-materials-asphalt">Asphalt</h3>
+            <table aria-labelledby="render-materials-asphalt">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Aggregate%20Asphalt_texture.png">
+                                <img src="assets/images/materials/Coarse%20Aggregate%20Asphalt_texture.png" width="1536" height="160" loading="lazy" alt="Coarse Aggregate Asphalt texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Aggregate%20Asphalt_color.png">
+                                <img src="assets/images/materials/Coarse%20Aggregate%20Asphalt_color.png" width="1536" height="160" loading="lazy" alt="Coarse Aggregate Asphalt color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Coarse Aggregate Asphalt</strong><br>
+                            A dark charcoal strip with coarse, pale aggregate flecks represents an asphalt wearing course.
+                            <div class="material-hex">Color <code>#4E4C49</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Aggregate%20Asphalt_texture.png">
+                                <img src="assets/images/materials/Fine%20Aggregate%20Asphalt_texture.png" width="1536" height="160" loading="lazy" alt="Fine Aggregate Asphalt texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Aggregate%20Asphalt_color.png">
+                                <img src="assets/images/materials/Fine%20Aggregate%20Asphalt_color.png" width="1536" height="160" loading="lazy" alt="Fine Aggregate Asphalt color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Fine Aggregate Asphalt</strong><br>
+                            Fine gray speckles give this dark asphalt an even finish for a smooth pavement surface.
+                            <div class="material-hex">Color <code>#45474A</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Fresh%20Dark%20Asphalt_texture.png">
+                                <img src="assets/images/materials/Fresh%20Dark%20Asphalt_texture.png" width="1536" height="160" loading="lazy" alt="Fresh Dark Asphalt texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Fresh%20Dark%20Asphalt_color.png">
+                                <img src="assets/images/materials/Fresh%20Dark%20Asphalt_color.png" width="1536" height="160" loading="lazy" alt="Fresh Dark Asphalt color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Fresh Dark Asphalt</strong><br>
+                            A nearly black surface with faint aggregate flecks represents newly laid asphalt.
+                            <div class="material-hex">Color <code>#333538</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Gray%20Asphalt_texture.png">
+                                <img src="assets/images/materials/Warm%20Gray%20Asphalt_texture.png" width="1536" height="160" loading="lazy" alt="Warm Gray Asphalt texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Gray%20Asphalt_color.png">
+                                <img src="assets/images/materials/Warm%20Gray%20Asphalt_color.png" width="1536" height="160" loading="lazy" alt="Warm Gray Asphalt color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Warm Gray Asphalt</strong><br>
+                            Brown-gray asphalt with subtle grains gives a paved surface a warmer tone.
+                            <div class="material-hex">Color <code>#625B54</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Weathered%20Gray%20Asphalt_texture.png">
+                                <img src="assets/images/materials/Weathered%20Gray%20Asphalt_texture.png" width="1536" height="160" loading="lazy" alt="Weathered Gray Asphalt texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Weathered%20Gray%20Asphalt_color.png">
+                                <img src="assets/images/materials/Weathered%20Gray%20Asphalt_color.png" width="1536" height="160" loading="lazy" alt="Weathered Gray Asphalt color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Weathered Gray Asphalt</strong><br>
+                            A mottled medium-gray surface with exposed flecks represents aged asphalt.
+                            <div class="material-hex">Color <code>#57595B</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-base">Base</h3>
+            <table aria-labelledby="render-materials-base">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Granular%20Base_texture.png">
+                                <img src="assets/images/materials/Dark%20Granular%20Base_texture.png" width="1536" height="160" loading="lazy" alt="Dark Granular Base texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Granular%20Base_color.png">
+                                <img src="assets/images/materials/Dark%20Granular%20Base_color.png" width="1536" height="160" loading="lazy" alt="Dark Granular Base color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Dark Granular Base</strong><br>
+                            Dark angular aggregate forms a granular base layer beneath the pavement.
+                            <div class="material-hex">Color <code>#6F706D</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Gray%20Crushed%20Stone_texture.png">
+                                <img src="assets/images/materials/Gray%20Crushed%20Stone_texture.png" width="1536" height="160" loading="lazy" alt="Gray Crushed Stone texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Gray%20Crushed%20Stone_color.png">
+                                <img src="assets/images/materials/Gray%20Crushed%20Stone_color.png" width="1536" height="160" loading="lazy" alt="Gray Crushed Stone color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Gray Crushed Stone</strong><br>
+                            Angular gray stones distinguish the compacted aggregate base beneath the pavement.
+                            <div class="material-hex">Color <code>#85847F</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Light%20Limestone_texture.png">
+                                <img src="assets/images/materials/Light%20Limestone_texture.png" width="1536" height="160" loading="lazy" alt="Light Limestone texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Light%20Limestone_color.png">
+                                <img src="assets/images/materials/Light%20Limestone_color.png" width="1536" height="160" loading="lazy" alt="Light Limestone color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Light Limestone</strong><br>
+                            Light cream and gray limestone chips represent a pale crushed-stone base layer.
+                            <div class="material-hex">Color <code>#B1AAA0</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Mixed%20Aggregate%20Base_texture.png">
+                                <img src="assets/images/materials/Mixed%20Aggregate%20Base_texture.png" width="1536" height="160" loading="lazy" alt="Mixed Aggregate Base texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Mixed%20Aggregate%20Base_color.png">
+                                <img src="assets/images/materials/Mixed%20Aggregate%20Base_color.png" width="1536" height="160" loading="lazy" alt="Mixed Aggregate Base color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Mixed Aggregate Base</strong><br>
+                            Mixed gray and brown particles show a compacted base with varied aggregate sizes.
+                            <div class="material-hex">Color <code>#93897D</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Tan%20Crushed%20Gravel_texture.png">
+                                <img src="assets/images/materials/Tan%20Crushed%20Gravel_texture.png" width="1536" height="160" loading="lazy" alt="Tan Crushed Gravel texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Tan%20Crushed%20Gravel_color.png">
+                                <img src="assets/images/materials/Tan%20Crushed%20Gravel_color.png" width="1536" height="160" loading="lazy" alt="Tan Crushed Gravel color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Tan Crushed Gravel</strong><br>
+                            Tan angular gravel represents a light-colored crushed-gravel base course.
+                            <div class="material-hex">Color <code>#A89577</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-concrete">Concrete</h3>
+            <table aria-labelledby="render-materials-concrete">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Board-Formed%20Concrete_texture.png">
+                                <img src="assets/images/materials/Board-Formed%20Concrete_texture.png" width="1536" height="160" loading="lazy" alt="Board-Formed Concrete texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Board-Formed%20Concrete_color.png">
+                                <img src="assets/images/materials/Board-Formed%20Concrete_color.png" width="1536" height="160" loading="lazy" alt="Board-Formed Concrete color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Board-Formed Concrete</strong><br>
+                            Horizontal wood-grain marks give a board-formed finish to concrete walls or abutments.
+                            <div class="material-hex">Color <code>#AAA59C</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Broom-Finished%20Concrete_texture.png">
+                                <img src="assets/images/materials/Broom-Finished%20Concrete_texture.png" width="1536" height="160" loading="lazy" alt="Broom-Finished Concrete texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Broom-Finished%20Concrete_color.png">
+                                <img src="assets/images/materials/Broom-Finished%20Concrete_color.png" width="1536" height="160" loading="lazy" alt="Broom-Finished Concrete color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Broom-Finished Concrete</strong><br>
+                            Fine parallel ridges give this pale concrete the broom finish used on sidewalks and other exposed surfaces.
+                            <div class="material-hex">Color <code>#D0CEC7</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Concrete%20Cut%20Face_texture.png">
+                                <img src="assets/images/materials/Concrete%20Cut%20Face_texture.png" width="1536" height="160" loading="lazy" alt="Concrete Cut Face texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Concrete%20Cut%20Face_color.png">
+                                <img src="assets/images/materials/Concrete%20Cut%20Face_color.png" width="1536" height="160" loading="lazy" alt="Concrete Cut Face color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Concrete Cut Face</strong><br>
+                            A pale gray matrix with small visible stones represents a cut concrete face.
+                            <div class="material-hex">Color <code>#BAB9B3</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Exposed%20Aggregate%20Concrete_texture.png">
+                                <img src="assets/images/materials/Exposed%20Aggregate%20Concrete_texture.png" width="1536" height="160" loading="lazy" alt="Exposed Aggregate Concrete texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Exposed%20Aggregate%20Concrete_color.png">
+                                <img src="assets/images/materials/Exposed%20Aggregate%20Concrete_color.png" width="1536" height="160" loading="lazy" alt="Exposed Aggregate Concrete color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Exposed Aggregate Concrete</strong><br>
+                            Exposed rounded pebbles give a rough finish to walks or decorative concrete surfaces.
+                            <div class="material-hex">Color <code>#B3ADA1</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Smooth%20Formed%20Concrete_texture.png">
+                                <img src="assets/images/materials/Smooth%20Formed%20Concrete_texture.png" width="1536" height="160" loading="lazy" alt="Smooth Formed Concrete texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Smooth%20Formed%20Concrete_color.png">
+                                <img src="assets/images/materials/Smooth%20Formed%20Concrete_color.png" width="1536" height="160" loading="lazy" alt="Smooth Formed Concrete color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Smooth Formed Concrete</strong><br>
+                            A faintly mottled gray strip represents smooth formed concrete on walls or other poured surfaces.
+                            <div class="material-hex">Color <code>#C3C2BE</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-fill">Fill</h3>
+            <table aria-labelledby="render-materials-fill">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Common%20Earth%20Fill_texture.png">
+                                <img src="assets/images/materials/Common%20Earth%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Common Earth Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Common%20Earth%20Fill_color.png">
+                                <img src="assets/images/materials/Common%20Earth%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Common Earth Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Common Earth Fill</strong><br>
+                            Warm brown soil with small grains represents earth fill in embankments and backfill zones.
+                            <div class="material-hex">Color <code>#A08569</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Gravelly%20Fill_texture.png">
+                                <img src="assets/images/materials/Gravelly%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Gravelly Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Gravelly%20Fill_color.png">
+                                <img src="assets/images/materials/Gravelly%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Gravelly Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Gravelly Fill</strong><br>
+                            Brown soil with scattered gray pebbles shows gravelly material in a fill layer.
+                            <div class="material-hex">Color <code>#9A896F</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Rock%20Fill_texture.png">
+                                <img src="assets/images/materials/Rock%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Rock Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Rock%20Fill_color.png">
+                                <img src="assets/images/materials/Rock%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Rock Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Rock Fill</strong><br>
+                            Large angular stones packed with finer material represent rock fill within an embankment.
+                            <div class="material-hex">Color <code>#807B73</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Sandy%20Fill_texture.png">
+                                <img src="assets/images/materials/Sandy%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Sandy Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Sandy%20Fill_color.png">
+                                <img src="assets/images/materials/Sandy%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Sandy Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Sandy Fill</strong><br>
+                            Pale golden grains show a sandy soil layer in a fill zone.
+                            <div class="material-hex">Color <code>#C3AE88</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Silty%20Fill_texture.png">
+                                <img src="assets/images/materials/Silty%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Silty Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Silty%20Fill_color.png">
+                                <img src="assets/images/materials/Silty%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Silty Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Silty Fill</strong><br>
+                            Fine, muted brown particles represent a silty fill layer with little coarse stone.
+                            <div class="material-hex">Color <code>#A29887</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-grass">Grass</h3>
+            <table aria-labelledby="render-materials-grass">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Long%20Ditch%20Grass_texture.png">
+                                <img src="assets/images/materials/Long%20Ditch%20Grass_texture.png" width="1536" height="160" loading="lazy" alt="Long Ditch Grass texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Long%20Ditch%20Grass_color.png">
+                                <img src="assets/images/materials/Long%20Ditch%20Grass_color.png" width="1536" height="160" loading="lazy" alt="Long Ditch Grass color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Long Ditch Grass</strong><br>
+                            Long green blades and scattered seed stems show taller grass along a ditch.
+                            <div class="material-hex">Color <code>#6E8C1C</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Long%20Meadow%20Grass_texture.png">
+                                <img src="assets/images/materials/Long%20Meadow%20Grass_texture.png" width="1536" height="160" loading="lazy" alt="Long Meadow Grass texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Long%20Meadow%20Grass_color.png">
+                                <img src="assets/images/materials/Long%20Meadow%20Grass_color.png" width="1536" height="160" loading="lazy" alt="Long Meadow Grass color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Long Meadow Grass</strong><br>
+                            A continuous mix of long, fine green blades represents meadow growth along a verge or slope.
+                            <div class="material-hex">Color <code>#71911E</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Medium%20Boulevard%20Grass_texture.png">
+                                <img src="assets/images/materials/Medium%20Boulevard%20Grass_texture.png" width="1524" height="83" loading="lazy" alt="Medium Boulevard Grass texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Medium Boulevard Grass</strong><br>
+                            A low band of bright green blades adds grass cover to a boulevard or roadside verge.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Mixed%20Meadow%20Grass%20with%20Seed%20Heads_texture.png">
+                                <img src="assets/images/materials/Mixed%20Meadow%20Grass%20with%20Seed%20Heads_texture.png" width="1512" height="218" loading="lazy" alt="Mixed Meadow Grass with Seed Heads texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Mixed Meadow Grass with Seed Heads</strong><br>
+                            Grass with tall, tan seed heads shows a less manicured meadow edge.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Short%20Dry%20Grass_texture.png">
+                                <img src="assets/images/materials/Short%20Dry%20Grass_texture.png" width="1536" height="160" loading="lazy" alt="Short Dry Grass texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Short%20Dry%20Grass_color.png">
+                                <img src="assets/images/materials/Short%20Dry%20Grass_color.png" width="1536" height="160" loading="lazy" alt="Short Dry Grass color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Short Dry Grass</strong><br>
+                            A thin strip of straw-colored blades represents dry grass along a verge.
+                            <div class="material-hex">Color <code>#B2975B</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Short%20Mown%20Grass_texture.png">
+                                <img src="assets/images/materials/Short%20Mown%20Grass_texture.png" width="1536" height="160" loading="lazy" alt="Short Mown Grass texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Short%20Mown%20Grass_color.png">
+                                <img src="assets/images/materials/Short%20Mown%20Grass_color.png" width="1536" height="160" loading="lazy" alt="Short Mown Grass color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Short Mown Grass</strong><br>
+                            A short, even band of green blades represents mown roadside turf.
+                            <div class="material-hex">Color <code>#688A13</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Sparse%20Grass%20Cover_texture.png">
+                                <img src="assets/images/materials/Sparse%20Grass%20Cover_texture.png" width="1536" height="160" loading="lazy" alt="Sparse Grass Cover texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Sparse%20Grass%20Cover_color.png">
+                                <img src="assets/images/materials/Sparse%20Grass%20Cover_color.png" width="1536" height="160" loading="lazy" alt="Sparse Grass Cover color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Sparse Grass Cover</strong><br>
+                            Small separated green tufts show irregular grass cover on exposed ground.
+                            <div class="material-hex">Color <code>#7D8929</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Tall%20Ornamental%20Grass_texture.png">
+                                <img src="assets/images/materials/Tall%20Ornamental%20Grass_texture.png" width="1509" height="226" loading="lazy" alt="Tall Ornamental Grass texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Tall Ornamental Grass</strong><br>
+                            Tall clumps with yellow-tipped stems represent ornamental grasses in a planting bed.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-gravel-road">Gravel Road</h3>
+            <table aria-labelledby="render-materials-gravel-road">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Gravel%20Road_texture.png">
+                                <img src="assets/images/materials/Coarse%20Gravel%20Road_texture.png" width="1536" height="160" loading="lazy" alt="Coarse Gravel Road texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Gravel%20Road_color.png">
+                                <img src="assets/images/materials/Coarse%20Gravel%20Road_color.png" width="1536" height="160" loading="lazy" alt="Coarse Gravel Road color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Coarse Gravel Road</strong><br>
+                            Large gray and tan stones give the unpaved road surface a coarse aggregate finish.
+                            <div class="material-hex">Color <code>#847D75</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Compacted%20Gravel_texture.png">
+                                <img src="assets/images/materials/Fine%20Compacted%20Gravel_texture.png" width="1536" height="160" loading="lazy" alt="Fine Compacted Gravel texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Compacted%20Gravel_color.png">
+                                <img src="assets/images/materials/Fine%20Compacted%20Gravel_color.png" width="1536" height="160" loading="lazy" alt="Fine Compacted Gravel color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Fine Compacted Gravel</strong><br>
+                            Closely packed fine gray particles show a compacted gravel running surface on an unpaved road.
+                            <div class="material-hex">Color <code>#807C79</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Graded%20Gravel%20Road_texture.png">
+                                <img src="assets/images/materials/Graded%20Gravel%20Road_texture.png" width="1536" height="160" loading="lazy" alt="Graded Gravel Road texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Graded%20Gravel%20Road_color.png">
+                                <img src="assets/images/materials/Graded%20Gravel%20Road_color.png" width="1536" height="160" loading="lazy" alt="Graded Gravel Road color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Graded Gravel Road</strong><br>
+                            Mixed gray and brown stone sizes show a graded gravel running surface.
+                            <div class="material-hex">Color <code>#7F7A73</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Light%20Crushed%20Limestone_texture.png">
+                                <img src="assets/images/materials/Light%20Crushed%20Limestone_texture.png" width="1536" height="160" loading="lazy" alt="Light Crushed Limestone texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Light%20Crushed%20Limestone_color.png">
+                                <img src="assets/images/materials/Light%20Crushed%20Limestone_color.png" width="1536" height="160" loading="lazy" alt="Light Crushed Limestone color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Light Crushed Limestone</strong><br>
+                            Nearly white angular limestone chips represent a pale unpaved road surface.
+                            <div class="material-hex">Color <code>#C4BBB2</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Gravel%20Shoulder_texture.png">
+                                <img src="assets/images/materials/Warm%20Gravel%20Shoulder_texture.png" width="1536" height="160" loading="lazy" alt="Warm Gravel Shoulder texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Gravel%20Shoulder_color.png">
+                                <img src="assets/images/materials/Warm%20Gravel%20Shoulder_color.png" width="1536" height="160" loading="lazy" alt="Warm Gravel Shoulder color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Warm Gravel Shoulder</strong><br>
+                            Warm brown gravel with scattered lighter particles marks the shoulder beside a roadway.
+                            <div class="material-hex">Color <code>#967454</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-landscape">Landscape</h3>
+            <table aria-labelledby="render-materials-landscape">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Bark%20Mulch_texture.png">
+                                <img src="assets/images/materials/Bark%20Mulch_texture.png" width="1536" height="160" loading="lazy" alt="Bark Mulch texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Bark%20Mulch_color.png">
+                                <img src="assets/images/materials/Bark%20Mulch_color.png" width="1536" height="160" loading="lazy" alt="Bark Mulch color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Bark Mulch</strong><br>
+                            Reddish-brown bark chips represent a mulch layer in a planting bed.
+                            <div class="material-hex">Color <code>#79543C</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Topsoil_texture.png">
+                                <img src="assets/images/materials/Dark%20Topsoil_texture.png" width="1536" height="160" loading="lazy" alt="Dark Topsoil texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Topsoil_color.png">
+                                <img src="assets/images/materials/Dark%20Topsoil_color.png" width="1536" height="160" loading="lazy" alt="Dark Topsoil color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Dark Topsoil</strong><br>
+                            Dark brown organic-looking particles distinguish topsoil beneath planting.
+                            <div class="material-hex">Color <code>#66513F</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Decorative%20Gravel_texture.png">
+                                <img src="assets/images/materials/Decorative%20Gravel_texture.png" width="1536" height="160" loading="lazy" alt="Decorative Gravel texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Decorative%20Gravel_color.png">
+                                <img src="assets/images/materials/Decorative%20Gravel_color.png" width="1536" height="160" loading="lazy" alt="Decorative Gravel color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Decorative Gravel</strong><br>
+                            Rounded tan and cream pebbles represent decorative ground cover in a landscape strip.
+                            <div class="material-hex">Color <code>#ACA391</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Screened%20Topsoil_texture.png">
+                                <img src="assets/images/materials/Screened%20Topsoil_texture.png" width="1536" height="160" loading="lazy" alt="Screened Topsoil texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Screened%20Topsoil_color.png">
+                                <img src="assets/images/materials/Screened%20Topsoil_color.png" width="1536" height="160" loading="lazy" alt="Screened Topsoil color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Screened Topsoil</strong><br>
+                            Fine, uniform brown soil represents a screened topsoil bed below planting.
+                            <div class="material-hex">Color <code>#80664E</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Turf%20over%20Topsoil_texture.png">
+                                <img src="assets/images/materials/Turf%20over%20Topsoil_texture.png" width="1536" height="160" loading="lazy" alt="Turf over Topsoil texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Turf%20over%20Topsoil_color.png">
+                                <img src="assets/images/materials/Turf%20over%20Topsoil_color.png" width="1536" height="160" loading="lazy" alt="Turf over Topsoil color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Turf over Topsoil</strong><br>
+                            A narrow green turf cap lies above a dark soil layer to show a finished lawn section.
+                            <div class="material-hex">Color <code>#6D7B48</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-paving">Paving</h3>
+            <table aria-labelledby="render-materials-paving">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Brick%20Paving_texture.png">
+                                <img src="assets/images/materials/Brick%20Paving_texture.png" width="1536" height="160" loading="lazy" alt="Brick Paving texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Brick%20Paving_color.png">
+                                <img src="assets/images/materials/Brick%20Paving_color.png" width="1536" height="160" loading="lazy" alt="Brick Paving color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Brick Paving</strong><br>
+                            Staggered red brick courses with pale joints represent brick paving in a path or plaza.
+                            <div class="material-hex">Color <code>#A6674C</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Interlocking%20Concrete%20Pavers_texture.png">
+                                <img src="assets/images/materials/Interlocking%20Concrete%20Pavers_texture.png" width="1536" height="160" loading="lazy" alt="Interlocking Concrete Pavers texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Interlocking%20Concrete%20Pavers_color.png">
+                                <img src="assets/images/materials/Interlocking%20Concrete%20Pavers_color.png" width="1536" height="160" loading="lazy" alt="Interlocking Concrete Pavers color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Interlocking Concrete Pavers</strong><br>
+                            Gray interlocking block shapes show a paver surface for paths or hardscape.
+                            <div class="material-hex">Color <code>#96928E</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Permeable%20Pavers_texture.png">
+                                <img src="assets/images/materials/Permeable%20Pavers_texture.png" width="1536" height="160" loading="lazy" alt="Permeable Pavers texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Permeable%20Pavers_color.png">
+                                <img src="assets/images/materials/Permeable%20Pavers_color.png" width="1536" height="160" loading="lazy" alt="Permeable Pavers color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Permeable Pavers</strong><br>
+                            Rectangular gray units with stone-filled joints represent a permeable paver surface.
+                            <div class="material-hex">Color <code>#928F8B</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Stabilized%20Crushed%20Stone_texture.png">
+                                <img src="assets/images/materials/Stabilized%20Crushed%20Stone_texture.png" width="1536" height="160" loading="lazy" alt="Stabilized Crushed Stone texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Stabilized%20Crushed%20Stone_color.png">
+                                <img src="assets/images/materials/Stabilized%20Crushed%20Stone_color.png" width="1536" height="160" loading="lazy" alt="Stabilized Crushed Stone color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Stabilized Crushed Stone</strong><br>
+                            Fine light brown aggregate represents a stabilized crushed-stone path surface.
+                            <div class="material-hex">Color <code>#A79988</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-riprap">Riprap</h3>
+            <table aria-labelledby="render-materials-riprap">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Riprap_texture.png">
+                                <img src="assets/images/materials/Coarse%20Riprap_texture.png" width="1472" height="230" loading="lazy" alt="Coarse Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Coarse Riprap</strong><br>
+                            A row of large irregular gray rocks represents exposed riprap at a slope or channel edge.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Rock%20Armour_texture.png">
+                                <img src="assets/images/materials/Coarse%20Rock%20Armour_texture.png" width="1536" height="160" loading="lazy" alt="Coarse Rock Armour texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Rock%20Armour_color.png">
+                                <img src="assets/images/materials/Coarse%20Rock%20Armour_color.png" width="1536" height="160" loading="lazy" alt="Coarse Rock Armour color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Coarse Rock Armour</strong><br>
+                            Coarse blue-gray angular rocks form an armour layer along a bank or outlet.
+                            <div class="material-hex">Color <code>#7D8085</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Angular%20Riprap_texture.png">
+                                <img src="assets/images/materials/Fine%20Angular%20Riprap_texture.png" width="1536" height="160" loading="lazy" alt="Fine Angular Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Angular%20Riprap_color.png">
+                                <img src="assets/images/materials/Fine%20Angular%20Riprap_color.png" width="1536" height="160" loading="lazy" alt="Fine Angular Riprap color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Fine Angular Riprap</strong><br>
+                            Small sharply angular gray stones show fine riprap on a protective surface.
+                            <div class="material-hex">Color <code>#747579</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Fine%20Riprap_texture.png">
+                                <img src="assets/images/materials/Fine%20Riprap_texture.png" width="1449" height="224" loading="lazy" alt="Fine Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Fine Riprap</strong><br>
+                            A low pile of small gray rocks represents exposed fine riprap.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Large%20Rock%20Armour_texture.png">
+                                <img src="assets/images/materials/Large%20Rock%20Armour_texture.png" width="1466" height="242" loading="lazy" alt="Large Rock Armour texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Large Rock Armour</strong><br>
+                            Large angular boulders show a heavy exposed armour layer at a bank or toe.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Medium%20Gray%20Riprap_texture.png">
+                                <img src="assets/images/materials/Medium%20Gray%20Riprap_texture.png" width="1536" height="160" loading="lazy" alt="Medium Gray Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Medium%20Gray%20Riprap_color.png">
+                                <img src="assets/images/materials/Medium%20Gray%20Riprap_color.png" width="1536" height="160" loading="lazy" alt="Medium Gray Riprap color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Medium Gray Riprap</strong><br>
+                            Medium angular gray stones represent a continuous riprap layer along a slope.
+                            <div class="material-hex">Color <code>#7F8084</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Medium%20Riprap_texture.png">
+                                <img src="assets/images/materials/Medium%20Riprap_texture.png" width="1464" height="224" loading="lazy" alt="Medium Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Medium Riprap</strong><br>
+                            A band of medium-sized irregular stones represents exposed riprap at a ditch or slope edge.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Mixed%20Riprap_texture.png">
+                                <img src="assets/images/materials/Warm%20Mixed%20Riprap_texture.png" width="1536" height="160" loading="lazy" alt="Warm Mixed Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Warm%20Mixed%20Riprap_color.png">
+                                <img src="assets/images/materials/Warm%20Mixed%20Riprap_color.png" width="1536" height="160" loading="lazy" alt="Warm Mixed Riprap color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Warm Mixed Riprap</strong><br>
+                            Mixed tan and gray angular rocks show a warmer riprap finish on an armoured slope.
+                            <div class="material-hex">Color <code>#8D847D</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Weathered%20Riprap_texture.png">
+                                <img src="assets/images/materials/Weathered%20Riprap_texture.png" width="1536" height="160" loading="lazy" alt="Weathered Riprap texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Weathered%20Riprap_color.png">
+                                <img src="assets/images/materials/Weathered%20Riprap_color.png" width="1536" height="160" loading="lazy" alt="Weathered Riprap color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Weathered Riprap</strong><br>
+                            Brown-gray stones with rough faces represent weathered riprap in a protective layer.
+                            <div class="material-hex">Color <code>#79706A</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-shrubs">Shrubs</h3>
+            <table aria-labelledby="render-materials-shrubs">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Low%20Spreading%20Shrubs_texture.png">
+                                <img src="assets/images/materials/Low%20Spreading%20Shrubs_texture.png" width="1478" height="127" loading="lazy" alt="Low Spreading Shrubs texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Low Spreading Shrubs</strong><br>
+                            Low, irregular mounds of green foliage represent shrub planting along a landscaped strip.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Medium%20Dense%20Shrubs_texture.png">
+                                <img src="assets/images/materials/Medium%20Dense%20Shrubs_texture.png" width="1474" height="247" loading="lazy" alt="Medium Dense Shrubs texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Medium Dense Shrubs</strong><br>
+                            Dense rounded green shrubs form a continuous band of planting.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Tall%20Shrubs%20with%20Long%20Grass_texture.png">
+                                <img src="assets/images/materials/Tall%20Shrubs%20with%20Long%20Grass_texture.png" width="1477" height="444" loading="lazy" alt="Tall Shrubs with Long Grass texture">
+                                <span>Texture</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Tall Shrubs with Long Grass</strong><br>
+                            Tall rounded shrubs rise above long grasses to show layered landscape planting.
+                            <div class="material-hex">Texture only</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-specialty">Specialty</h3>
+            <table aria-labelledby="render-materials-specialty">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Erosion%20Control%20Blanket_texture.png">
+                                <img src="assets/images/materials/Erosion%20Control%20Blanket_texture.png" width="1536" height="160" loading="lazy" alt="Erosion Control Blanket texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Erosion%20Control%20Blanket_color.png">
+                                <img src="assets/images/materials/Erosion%20Control%20Blanket_color.png" width="1536" height="160" loading="lazy" alt="Erosion Control Blanket color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Erosion Control Blanket</strong><br>
+                            A dense mesh of tan fibers shows a straw-like erosion blanket over a soil slope.
+                            <div class="material-hex">Color <code>#C59A62</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Free-Draining%20Clear%20Stone_texture.png">
+                                <img src="assets/images/materials/Free-Draining%20Clear%20Stone_texture.png" width="1536" height="160" loading="lazy" alt="Free-Draining Clear Stone texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Free-Draining%20Clear%20Stone_color.png">
+                                <img src="assets/images/materials/Free-Draining%20Clear%20Stone_color.png" width="1536" height="160" loading="lazy" alt="Free-Draining Clear Stone color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Free-Draining Clear Stone</strong><br>
+                            Open spaces between coarse blue-gray stones illustrate a free-draining aggregate layer.
+                            <div class="material-hex">Color <code>#797C81</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Open-Cell%20Concrete%20Blocks_texture.png">
+                                <img src="assets/images/materials/Open-Cell%20Concrete%20Blocks_texture.png" width="1536" height="160" loading="lazy" alt="Open-Cell Concrete Blocks texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Open-Cell%20Concrete%20Blocks_color.png">
+                                <img src="assets/images/materials/Open-Cell%20Concrete%20Blocks_color.png" width="1536" height="160" loading="lazy" alt="Open-Cell Concrete Blocks color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Open-Cell Concrete Blocks</strong><br>
+                            Pale concrete ribs frame brown infilled cells, showing a cellular surface for slope or channel protection.
+                            <div class="material-hex">Color <code>#8F7C68</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Sand%20Bedding_texture.png">
+                                <img src="assets/images/materials/Sand%20Bedding_texture.png" width="1536" height="160" loading="lazy" alt="Sand Bedding texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Sand%20Bedding_color.png">
+                                <img src="assets/images/materials/Sand%20Bedding_color.png" width="1536" height="160" loading="lazy" alt="Sand Bedding color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Sand Bedding</strong><br>
+                            Fine golden sand represents a bedding layer beneath paving or a buried utility.
+                            <div class="material-hex">Color <code>#C19768</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-subbase">Subbase</h3>
+            <table aria-labelledby="render-materials-subbase">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Brown%20Mixed%20Fill_texture.png">
+                                <img src="assets/images/materials/Brown%20Mixed%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Brown Mixed Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Brown%20Mixed%20Fill_color.png">
+                                <img src="assets/images/materials/Brown%20Mixed%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Brown Mixed Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Brown Mixed Fill</strong><br>
+                            Brown sand and scattered stones represent a mixed lower granular layer below the base.
+                            <div class="material-hex">Color <code>#8F765E</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Gravel%20Fill_texture.png">
+                                <img src="assets/images/materials/Coarse%20Gravel%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Coarse Gravel Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Coarse%20Gravel%20Fill_color.png">
+                                <img src="assets/images/materials/Coarse%20Gravel%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Coarse Gravel Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Coarse Gravel Fill</strong><br>
+                            Coarse tan and gray particles give this gravel subbase a rough texture.
+                            <div class="material-hex">Color <code>#A48D71</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Gray-Brown%20Granular%20Fill_texture.png">
+                                <img src="assets/images/materials/Gray-Brown%20Granular%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Gray-Brown Granular Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Gray-Brown%20Granular%20Fill_color.png">
+                                <img src="assets/images/materials/Gray-Brown%20Granular%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Gray-Brown Granular Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Gray-Brown Granular Fill</strong><br>
+                            Fine gray-brown aggregate with occasional pebbles represents a granular subbase.
+                            <div class="material-hex">Color <code>#9D9183</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Pale%20Sand%20and%20Gravel_texture.png">
+                                <img src="assets/images/materials/Pale%20Sand%20and%20Gravel_texture.png" width="1536" height="160" loading="lazy" alt="Pale Sand and Gravel texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Pale%20Sand%20and%20Gravel_color.png">
+                                <img src="assets/images/materials/Pale%20Sand%20and%20Gravel_color.png" width="1536" height="160" loading="lazy" alt="Pale Sand and Gravel color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Pale Sand and Gravel</strong><br>
+                            Pale tan sand with scattered gravel represents a granular subbase below the base course.
+                            <div class="material-hex">Color <code>#CBB99A</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Sandy%20Granular%20Fill_texture.png">
+                                <img src="assets/images/materials/Sandy%20Granular%20Fill_texture.png" width="1536" height="160" loading="lazy" alt="Sandy Granular Fill texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Sandy%20Granular%20Fill_color.png">
+                                <img src="assets/images/materials/Sandy%20Granular%20Fill_color.png" width="1536" height="160" loading="lazy" alt="Sandy Granular Fill color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Sandy Granular Fill</strong><br>
+                            Warm tan grains and fine stones represent a sandy lower granular layer.
+                            <div class="material-hex">Color <code>#C2AB85</code></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="render-materials-water">Water</h3>
+            <table aria-labelledby="render-materials-water">
+                <thead>
+                    <tr><th scope="col">Preview</th><th scope="col">Details</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Calm%20Pond%20Water_texture.png">
+                                <img src="assets/images/materials/Calm%20Pond%20Water_texture.png" width="1536" height="160" loading="lazy" alt="Calm Pond Water texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Calm%20Pond%20Water_color.png">
+                                <img src="assets/images/materials/Calm%20Pond%20Water_color.png" width="1536" height="160" loading="lazy" alt="Calm Pond Water color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Calm Pond Water</strong><br>
+                            Soft blue ripples show a calm pond surface in a basin or water feature.
+                            <div class="material-hex">Color <code>#6B87A2</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Rippling%20Water_texture.png">
+                                <img src="assets/images/materials/Dark%20Rippling%20Water_texture.png" width="1536" height="160" loading="lazy" alt="Dark Rippling Water texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Dark%20Rippling%20Water_color.png">
+                                <img src="assets/images/materials/Dark%20Rippling%20Water_color.png" width="1536" height="160" loading="lazy" alt="Dark Rippling Water color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Dark Rippling Water</strong><br>
+                            Dark blue waves and highlights show a rippling water surface in a channel or basin.
+                            <div class="material-hex">Color <code>#445C6F</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Shallow%20Ditch%20Water_texture.png">
+                                <img src="assets/images/materials/Shallow%20Ditch%20Water_texture.png" width="1536" height="160" loading="lazy" alt="Shallow Ditch Water texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Shallow%20Ditch%20Water_color.png">
+                                <img src="assets/images/materials/Shallow%20Ditch%20Water_color.png" width="1536" height="160" loading="lazy" alt="Shallow Ditch Water color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Shallow Ditch Water</strong><br>
+                            A muted blue-green strip with fine ripples represents shallow water at the bottom of a roadside ditch.
+                            <div class="material-hex">Color <code>#7C8E8C</code></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a class="material-preview" href="assets/images/materials/Slow-Moving%20Channel%20Water_texture.png">
+                                <img src="assets/images/materials/Slow-Moving%20Channel%20Water_texture.png" width="1536" height="160" loading="lazy" alt="Slow-Moving Channel Water texture">
+                                <span>Texture</span>
+                            </a>
+                            <a class="material-preview" href="assets/images/materials/Slow-Moving%20Channel%20Water_color.png">
+                                <img src="assets/images/materials/Slow-Moving%20Channel%20Water_color.png" width="1536" height="160" loading="lazy" alt="Slow-Moving Channel Water color swatch">
+                                <span>Color swatch</span>
+                            </a>
+                        </td>
+                        <td>
+                            <strong>Slow-Moving Channel Water</strong><br>
+                            Long, subdued teal ripples show a slow-moving water surface in a channel.
+                            <div class="material-hex">Color <code>#537679</code></div>
+                        </td>
                     </tr>
                 </tbody>
             </table>
