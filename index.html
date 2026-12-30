@@ -271,17 +271,17 @@
                 </tr>
                 <tr style="background-color: #fafbfc;">
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Render &amp; Material Styles</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Standard Wireframe (<code>-WF</code>) generation</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">No</td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Wireframe (<code>-WF</code>), Detail Hatch (<code>-DET</code>) &amp; Realistic Solid (<code>-REA</code>) modes</td>
                 </tr>
                 <tr>
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Supplemental Entourage Assets</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Limited / preview-only</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">No</td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Full library insertion (People, Vehicles, Vegetation, Street Lights, Underground, etc.)</td>
                 </tr>
                 <tr style="background-color: #fafbfc;">
                     <td style="padding: 10px; border: 1px solid #eaeaea;"><strong>Live Preview &amp; Export</strong></td>
-                    <td style="padding: 10px; border: 1px solid #eaeaea;">Live preview inspection</td>
+                    <td style="padding: 10px; border: 1px solid #eaeaea;">No</td>
                     <td style="padding: 10px; border: 1px solid #eaeaea;">Full theme overrides, custom backgrounds &amp; high-resolution image export</td>
                 </tr>
             </tbody>
@@ -369,10 +369,10 @@
         <!-- CHAPTER 3: TYPICAL SECTION ELEMENTS        -->
         <!-- ========================================== -->
         <h2 id="roadway-geometry">RoadWay Geometry Elements</h2>
-        <p>Roadway Geometry elements serve as the core structural subassemblies for defining the driven, load-bearing surfaces of your cross-section corridors. These components dictate travel widths, cross-drainage grading, and subsurface pavement design depths.</p>
+        <p>Roadway Geometry elements are the basic building blocks for drawing the main road surface in a 2D typical section. They control lane widths, cross-slopes, and pavement layer depths.</p>
 
         <!-- SUB-ELEMENT: LANE -->
-        <h3 id="lane-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: LANE</h3>
+        <h3 id="lane-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element: LANE</h3>
         <p>The <strong>LANE</strong> element creates a parametric travel lane component complete with independent cross-slope controls and up to four distinct, cascading structural pavement layers.</p>
 
         <figure class="element-diagram">
@@ -458,8 +458,8 @@
         </ul>
 
         <!-- SUB-ELEMENT: SHOULDER -->
-        <h3 id="shoulder-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SHOULDER</h3>
-        <p>The <strong>SHOULDER</strong> element constructs a flexible roadside structural shoulder. It features an integrated drainage fall slope, layered pavement stratigraphy depths, and smart contextual <strong>Daylight Grade</strong> boundaries that can target your existing ground or embankment zones.</p>
+        <h3 id="shoulder-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element: SHOULDER</h3>
+        <p>The <strong>SHOULDER</strong> element draws a 2D shoulder with adjustable width, slope, pavement layers, and an optional daylight slope.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/shoulder.png" alt="Shoulder width, pavement layers, and daylight slope" width="2453" height="949" loading="lazy">
@@ -555,7 +555,7 @@
         </ul>
 
         <!-- SUB-ELEMENT: MEDIAN -->
-        <h3 id="median-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: MEDIAN</h3>
+        <h3 id="median-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element: MEDIAN</h3>
         <p>The <strong>MEDIAN</strong> element provides a smart, multi-configuration structural barrier or island separating opposing directions of traffic. This component can switch dynamically between two structural design states: a paved structural corridor (<strong>Flush Mode</strong>) or an elevated island assembly (<strong>Raised Mode</strong>).</p>
 
         <figure class="element-diagram">
@@ -564,7 +564,7 @@
         </figure>
 
         <h4 style="color: #222; margin-top: 25px; font-size: 1.1em;">🔴 Mode 1: Flush Paved Median Configuration</h4>
-        <p>When <code>Median Mode</code> is set to <strong>Flush</strong>, the tool builds a flat, structurally paved zone. This setup includes full subsurface pavement course layers and an option to deploy a concrete center median safety barrier.</p>
+        <p>The <strong>MEDIAN</strong> element draws a 2D median between opposing traffic directions, letting you switch between a paved Flush median and a curbed Raised island.</p>
 
         <table style="width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -713,7 +713,7 @@
 
         <!-- SUB-ELEMENT: CURB/GUTTER -->
         <h3 id="curb-gutter-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: CURB &amp; GUTTER</h3>
-        <p>The <strong>CURB_GUTTER</strong> element builds a high-fidelity, parametric concrete edge drainage profile. It structures a combined catch gutter and structural barrier wall complete with independent back-of-curb aggregate sub-base extensions. This element acts as the critical hydraulic transition boundary between driving lanes and roadside streetscape features.</p>
+        <p>The <strong>CURB_GUTTER</strong> element draws a 2D concrete curb and gutter at the edge of the road, with customizable dimensions and an optional sub-base extension behind the curb.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/curb%20and%20gutter.png" alt="Curb face, gutter pan, flowline, and sub-base dimensions" width="2222" height="1135" loading="lazy">
@@ -803,7 +803,7 @@
         <!-- STREETSCAPE / ROADSIDE FEATURES            -->
         <!-- ========================================== -->
         <h2 id="streetscape-road-side-features">Streetscape / Roadside Features</h2>
-        <p>Streetscape and Roadside elements are designed to model multi-modal rights-of-way outside the vehicle travel lanes. These components handle civilian transit envelopes, active landscaping zones, and protective utility or geometric buffer margins.</p>
+        <p>Streetscape and Roadside elements draw the areas outside the travel lanes in your 2D cross-section, such as sidewalks, pathways, boulevards, and buffer strips.</p>
 
         <!-- SUB-ELEMENT: PATHWAY -->
         <h3 id="pathway-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: PATHWAY</h3>
@@ -950,7 +950,7 @@
 
         <!-- SUB-ELEMENT: EARTHWORK BUFFER -->
         <h3 id="buffer-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BUFFER (Grading Margin)</h3>
-        <p>This configuration of the <strong>BUFFER</strong> element acts as a clear grading margin or right-of-way flat tolerance zone before initiating heavy side slopes or embankment structures.</p>
+        <p>The <strong>BUFFER</strong> element draws a flat 2D strip next to the road or pathway, giving you space before the side slope or embankment begins.</p>
 
         <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; text-align: left;">
             <thead>
@@ -1011,11 +1011,11 @@
         <!-- EARTHWORKS & DRAINAGE                      -->
         <!-- ========================================== -->
         <h2 id="earthworks-drainage">Earthworks &amp; Drainage Elements</h2>
-        <p>Earthworks and Drainage elements model structural grading transitions, embankment protections, and dynamic benching systems. These components allow your assembly corridor to step, profile, or slope safely down or up to target daylight interfaces.</p>
+        <p>Earthworks and Drainage elements draw the 2D slopes, ditches, benches, and embankments outside the roadway, letting you step or slope the section up or down to the edge of your drawing.</p>
 
         <!-- SUB-ELEMENT: SIDE_SLOPE -->
         <h3 id="side-slope-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: SIDE_SLOPE (Daylight Grading)</h3>
-        <p>The <strong>SIDE_SLOPE</strong> subassembly acts as the primary daylighting component for your design corridor. It projects a grading link outward at an explicit horizontal-to-vertical ratio to tie the outer edge of your roadway or streetscape features smoothly back into existing ground boundaries.</p>
+        <p>The <strong>SIDE_SLOPE</strong> element draws an angled 2D line at a set horizontal-to-vertical ratio to slope the outer edge of your roadway or streetscape back to the ground line.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/sideslope.png" alt="Side slope from the shoulder hinge to the toe" width="2067" height="844" loading="lazy">
@@ -1071,7 +1071,7 @@
 
         <!-- SUB-ELEMENT: DITCH -->
         <h3 id="ditch-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: DITCH (Drainage Channel)</h3>
-        <p>The <strong>DITCH</strong> element models a parametric trapezoidal stormwater drainage channel alongside the roadway corridor. It features independent control links for a flat ditch invert floor width, explicit channel cut depths, and unique side slopes to route run-off safely away from the structural subgrade layers.</p>
+        <p>The <strong>DITCH</strong> element draws a 2D roadside drainage ditch with adjustable bottom width, depth, and side slopes.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/ditch.png" alt="Ditch foreslope, bottom width, depth, and backslope" width="2308" height="808" loading="lazy">
@@ -1126,7 +1126,7 @@
 
         <!-- SUB-ELEMENT: BENCH -->
         <h3 id="bench-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BENCH (Benching Grading)</h3>
-        <p>The <strong>BENCH</strong> subassembly provides advanced, multi-tier slope configurations for steep deep-cut excavations or heavy structural embankments. It calculates vertical profile bounds to automatically insert safety steps or catchment shelves based on design elevation thresholds.</p>
+        <p>The <strong>BENCH</strong> element draws a stepped flat ledge inside a tall cut or fill slope in your 2D typical section.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/bench.png" alt="Bench width, slope, and upper and lower cut or fill grades" width="2271" height="850" loading="lazy">
@@ -1196,7 +1196,7 @@
 
         <!-- SUB-ELEMENT: BERM -->
         <h3 id="berm-element" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BERM</h3>
-        <p>The <strong>BERM</strong> element generates an elevated trapezoidal fill barrier or landscape mound profile. It is commonly implemented for screening, acoustic dampening, or redirecting stormwater runoff paths alongside rights-of-way.</p>
+        <p>The <strong>BERM</strong> element draws a raised 2D mound or earth barrier beside the road, commonly used for screening, noise reduction, or drainage control.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/berm.png" alt="Berm height, top width, foreslope, and backslope" width="2395" height="836" loading="lazy">
@@ -1256,11 +1256,11 @@
         <!-- BARRIERS, WALLS & MISC                     -->
         <!-- ========================================== -->
         <h2 id="barriers-walls-misc">Barriers, Walls &amp; Misc Elements</h2>
-        <p>Barriers, Walls and Miscellaneous elements allow designers to integrate rigid structural features when grade requirements or space limitations prevent typical flat slopes. These tools are critical for urban grade separation and roadside hazard protection.</p>
+        <p>Barriers, Walls and Miscellaneous elements draw 2D features like barriers and retaining walls when space is tight and standard slopes won't fit.</p>
 
         <!-- SUB-ELEMENT: BARRIER -->
         <h3 id="barrier-component" style="color: #0366d6; font-size: 1.3em; margin-top: 40px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: BARRIER (New Jersey Safety Shape)</h3>
-        <p>The <strong>BARRIER</strong> subassembly builds a high-fidelity parametric median or roadside safety barrier modeled after the standard New Jersey profile. It uses a three-stage vertical lift and three variable horizontal spans to generate the exact sloped crash-attenuation concrete shoulders required by transit authorities.</p>
+        <p>The <strong>BARRIER</strong> element draws a 2D concrete safety barrier—such as a New Jersey profile—with adjustable heights and widths for medians or roadsides.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/barrier.png" alt="New Jersey barrier cross-section and key dimensions" width="1730" height="1262" loading="lazy">
@@ -1327,7 +1327,7 @@
 
         <!-- SUB-ELEMENT: RETAINING_WALL -->
         <h3 id="retaining-wall-element" style="color: #0366d6; font-size: 1.3em; margin-top: 30px; border-bottom: 1px solid #0366d6; padding-bottom: 3px;">Element Profile: RETAINING_WALL</h3>
-        <p>The <strong>RETAINING_WALL</strong> element generates a parametric structural T-shaped cantilever concrete retaining structure. It exposes precise structural boundary nodes to control structural concrete thickness, footing projections, and front sub-grade embedment lines alongside a built-in earth-backfill slope modifier.</p>
+        <p>The <strong>RETAINING_WALL</strong> element draws a 2D T-shaped concrete retaining wall with adjustable wall thickness, footing width, embedment depth, and backfill slope.</p>
 
         <figure class="element-diagram">
             <img src="assets/images/retaining%20wall.png" alt="Retaining wall stem, toe, heel, and footing dimensions" width="1691" height="1168" loading="lazy">
